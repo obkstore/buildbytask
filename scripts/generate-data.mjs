@@ -146,6 +146,44 @@ function copyJson(name, target) {
 
 function writeJson(target, name, value) { fs.writeFileSync(path.join(target, name), `${JSON.stringify(value)}\n`) }
 
+function jsonArray(value, fallback = []) {
+  if (!value) return fallback
+  try { const parsed = JSON.parse(value); return Array.isArray(parsed) ? parsed : fallback } catch { return fallback }
+}
+
+function productFromCatalogRow(row, existing) {
+  const previous = existing || {}
+  const shortSpec = row.short_description || row.short_spec || previous.shortSpec || `${row.brand} ${row.model}`.trim()
+  const labels = jsonArray(row.legacy_labels, previous.legacyLabels || [row.name])
+  const benchmarkNames = jsonArray(row.benchmark_names, previous.benchmarkNames || [])
+  return {
+    ...previous,
+    id: row.id,
+    type: row.category,
+    name: row.name || previous.name || `${row.brand} ${row.model}`.trim(),
+    shortSpec,
+    image: row.image || previous.image || `/images/generated/${row.category.toLowerCase().replaceAll(' ', '-')}.webp`,
+    imageKind: row.image_kind || previous.imageKind || 'generated-category',
+    asin: row.asin || previous.asin || null,
+    isSample: row.is_sample ? row.is_sample === 'true' : Boolean(previous.isSample),
+    legacyLabels: labels,
+    benchmarkNames: benchmarkNames.length ? benchmarkNames : previous.benchmarkNames,
+    affiliateUrl: row.amazon_url || previous.affiliateUrl || null,
+    ...(existing ? {} : {catalogSource: 'csv'})
+  }
+}
+
+function detailFromCatalogRow(row) {
+  return {
+    kind: row.kind || 'Model',
+    specs: specsForRow(row),
+    ...(row.publication ? { publication: row.publication } : {}),
+    ...(row.use ? { use: row.use } : {}),
+    ...(row.check ? { check: row.check } : {}),
+    ...(row.source_url ? { source: row.source_url } : {})
+  }
+}
+
 function build() {
   const temporary = path.join(root, 'src', `.generated-${process.pid}-${Date.now()}`)
   const publicTemporary = path.join(root, 'public', `.fps-${process.pid}-${Date.now()}`)
@@ -187,12 +225,14 @@ function build() {
     const catalogCsv = readCatalogRows()
     const products = JSON.parse(fs.readFileSync(path.join(temporary, 'products.json'), 'utf8'))
     const productSpecs = JSON.parse(fs.readFileSync(path.join(temporary, 'productSpecs.json'), 'utf8'))
-    const existingIds = new Set(products.map(product => product.id))
+    const productsById = new Map(products.map(product => [product.id, product]))
     for (const row of catalogCsv.rows) {
-      if (existingIds.has(row.id)) continue
-      existingIds.add(row.id)
-      products.push({ id: row.id, type: row.category, name: `${row.brand} ${row.model}`, shortSpec: row.short_description, image: `/images/generated/${row.category.toLowerCase().replaceAll(' ', '-')}.webp`, imageKind: 'generated-category', affiliateUrl: null, asin: row.asin || null, isSample: false, catalogSource: 'csv', legacyLabels: [`${row.brand} ${row.model}`] })
-      productSpecs[row.id] = { kind: 'Model', specs: specsForRow(row), use: row.best_for, check: `Confirm the surrounding parts support the documented ${row.category.toLowerCase()} specifications before purchasing.`, source: row.source_url }
+      const existing = productsById.get(row.id)
+      const product = productFromCatalogRow(row, existing)
+      if (!existing) products.push(product)
+      else Object.assign(existing, product)
+      productsById.set(row.id, existing || product)
+      productSpecs[row.id] = detailFromCatalogRow(row)
     }
     writeJson(temporary, 'catalog-index.json', products)
     writeJson(temporary, 'productSpecs.json', productSpecs)
@@ -218,7 +258,7 @@ function build() {
       chunks.push(name)
     }
     writeJson(publicTemporary, 'index.json', { totalRows: gaming.records.length, chunkSize, chunks })
-    const catalogFiles = catalogCsv.files.map(file => ({ file: `data/catalog/${file}`, ...checksum(path.join(root, 'data', 'catalog', file)), rows: file === 'needs_review.csv' ? catalogCsv.needsReview.length : catalogCsv.rows.filter(row => row._file === file).length }))
+    const catalogFiles = catalogCsv.files.map(file => ({ file: `data/catalog-next/${file}`, ...checksum(path.join(root, 'data', 'catalog-next', file)), rows: file === 'needs_review.csv' ? catalogCsv.needsReview.length : catalogCsv.rows.filter(row => row._file === file).length }))
     writeJson(temporary, 'data-quality.json', { gamingCsv: gaming.report, catalogCsv: catalogCsv.report, processed, generatedAt: new Date().toISOString() })
     const manifest = { generatedAt: new Date().toISOString(), sources: [...sourceManifest, ...catalogFiles, ...Object.values(processed), { file: 'data/raw/pc-game-fps-games.csv', ...checksum(fpsSource), rows: gaming.records.length }], outputs: { catalogRows: products.length, catalogCsvRows: catalogCsv.rows.length, gamingSourceRows: gaming.records.length, measuredGamingRuns: JSON.parse(fs.readFileSync(path.join(processedSource, 'gaming-benchmarks.json'), 'utf8')).records.length } }
     writeJson(temporary, 'manifest.json', manifest)

@@ -1,0 +1,181 @@
+{
+  "record_count": 512,
+  "files": {
+    "cases.csv": 10,
+    "coolers.csv": 7,
+    "cpus.csv": 50,
+    "external_storage.csv": 1,
+    "gpus.csv": 154,
+    "laptops.csv": 200,
+    "monitors.csv": 10,
+    "motherboards.csv": 25,
+    "peripherals.csv": 2,
+    "psus.csv": 11,
+    "rams.csv": 26,
+    "ssds.csv": 15,
+    "tools.csv": 1
+  },
+  "common_columns": [
+    "id",
+    "name",
+    "category",
+    "brand",
+    "model",
+    "series",
+    "release_year",
+    "aliases",
+    "legacy_labels",
+    "benchmark_names",
+    "kind",
+    "publication",
+    "status",
+    "hold_reason",
+    "short_description",
+    "short_spec",
+    "best_for",
+    "pros",
+    "cons",
+    "use_case",
+    "source_url",
+    "date_checked",
+    "source_note",
+    "amazon_url",
+    "asin",
+    "verified",
+    "use",
+    "check",
+    "image",
+    "image_kind",
+    "is_sample",
+    "specs_extra_json"
+  ],
+  "category_columns": {
+    "CPU": [
+      "cores",
+      "threads",
+      "base_ghz",
+      "boost_ghz",
+      "socket",
+      "tdp_w",
+      "cache_mb",
+      "igpu",
+      "ram_type"
+    ],
+    "GPU": [
+      "chip",
+      "vram_gb",
+      "vram_type",
+      "bus_bits",
+      "boost_mhz",
+      "wattage",
+      "length_mm",
+      "power_connectors",
+      "recommended_psu_w"
+    ],
+    "Motherboard": [
+      "socket",
+      "chipset",
+      "form_factor",
+      "ram_type",
+      "ram_slots",
+      "max_ram_gb",
+      "m2_slots",
+      "wifi",
+      "selected_sockets"
+    ],
+    "RAM": [
+      "capacity_gb",
+      "ram_type",
+      "kit",
+      "speed_mts",
+      "cas_latency",
+      "form_factor"
+    ],
+    "SSD": [
+      "capacity_gb",
+      "interface",
+      "form_factor",
+      "read_mbps",
+      "write_mbps",
+      "type"
+    ],
+    "PSU": [
+      "wattage",
+      "efficiency_rating",
+      "modular",
+      "form_factor",
+      "psu_format"
+    ],
+    "Case": [
+      "form_factor_support",
+      "max_gpu_length_mm",
+      "cooler_height_mm",
+      "psu_format",
+      "fans_included"
+    ],
+    "Cooler": [
+      "type",
+      "socket_support",
+      "tdp_rating_w",
+      "height_mm",
+      "radiator_mm",
+      "fans_included",
+      "selected_sockets"
+    ],
+    "Monitor": [
+      "size_in",
+      "resolution",
+      "refresh_hz",
+      "panel",
+      "response_ms",
+      "inputs"
+    ],
+    "Laptop": [
+      "cpu",
+      "gpu",
+      "ram_gb",
+      "ram_text",
+      "ram_type",
+      "storage_gb",
+      "storage_text",
+      "display_in",
+      "display_text",
+      "resolution",
+      "refresh_hz",
+      "panel",
+      "battery_wh",
+      "weight_kg",
+      "ports",
+      "os"
+    ],
+    "Peripherals": [
+      "type",
+      "connection",
+      "includes"
+    ],
+    "External storage": [
+      "capacity_gb",
+      "interface",
+      "form_factor",
+      "type"
+    ],
+    "Tools": [
+      "type",
+      "contents"
+    ]
+  },
+  "encoding": "UTF-8 with BOM",
+  "numeric_fields": [
+    "cooler_height_mm"
+  ],
+  "text_preservation": {
+    "ram_gb": "ram_text",
+    "storage_gb": "storage_text",
+    "display_in": "display_text"
+  },
+  "derived_fields": {
+    "short_spec": "short_description when identical",
+    "best_for": "use when identical"
+  },
+  "round_trip": "passed"
+}
