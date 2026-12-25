@@ -12,5 +12,8 @@ review/
 !.env.example
 *.log
 **/PRIVATE_provenance.json
-data/raw/
-
+data/raw/*
+!data/raw/pc-game-fps-games.csv
+!data/raw/open-gpu-benchmarks/
+data/raw/open-gpu-benchmarks/*
+!data/raw/open-gpu-benchmarks/official.json
