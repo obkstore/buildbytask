@@ -1,6 +1,13 @@
 node_modules/
 .next/
 out/
+edge-*/
+benchmark-screenshots/
+review/
+.backup/
+*_backup*/
+*backup*/
+*_backup_manifest.json
 .env*
 !.env.example
 *.log

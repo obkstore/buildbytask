@@ -8,6 +8,10 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 <!-- END:nextjs-agent-rules -->
 
+## Browser test profile policy
+
+All browser checks must import `scripts/browser-test-profile.mjs` and use `createBrowserTestRun()`. Profiles must be created in the operating system temporary directory, outside the project. Before deletion, the helper must verify the location and the run-owned marker, close only browser process IDs registered by that run, and then remove the profile. Never inspect `Cookies`, `Login Data`, or other browser databases, and never terminate an unregistered browser process.
+
 <!-- BEGIN:nextjs-agent-upgrade -->
 
 ## Next.js upgrade reminders

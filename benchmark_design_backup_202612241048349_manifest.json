@@ -1,9 +1,0 @@
-{
-  "created": "2026-12-24T10:48:34.941Z",
-  "backup": "benchmark_design_backup_202612241048349",
-  "files": [
-    "components/PublicGamingBenchmarks.jsx",
-    "scripts/generate-data.mjs",
-    "app/benchmarks/gpus/page.jsx"
-  ]
-}
