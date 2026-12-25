@@ -1,0 +1,34 @@
+{
+  "checkedDate": "2026-12-22",
+  "scope": "Images served by the site from public/images and app/icon.svg",
+  "unlicensedExternalOrUnrecorded": [],
+  "replacedWithLocalOriginals": [
+    "public/images/hero.svg",
+    "public/images/monitor.svg",
+    "public/images/ram.svg",
+    "public/images/ssd.svg",
+    "public/images/walnut.svg",
+    "public/images/workbench.svg"
+  ],
+  "projectCreatedAssets": [
+    "app/icon.svg",
+    "public/images/placeholders/game.svg",
+    "public/images/placeholders/part.svg"
+  ],
+  "licensedApprovedButNotUsedInGuides": [
+    "public/images/products/5600a.webp",
+    "public/images/products/drive.webp"
+  ],
+  "licensedButExcludedByCurrentPolicy": [
+    "public/images/products/3400.webp",
+    "public/images/products/8600.webp",
+    "public/images/products/9800e.webp",
+    "public/images/products/7950.webp",
+    "public/images/products/12900.webp",
+    "public/images/products/3060.webp",
+    "public/images/products/4070.webp",
+    "public/images/products/4080.webp",
+    "public/images/products/torrent.webp"
+  ],
+  "note": "The previously unrecorded editorial images were replaced with original local SVG assets. The product image license records are present in content/data/productPhotos.json. The two CC0 images are approved but unused in these guides. The remaining product images are CC BY, CC BY-SA or Free Art License, so they remain excluded from the guide content under the current CC0 or public-domain-only rule."
+}

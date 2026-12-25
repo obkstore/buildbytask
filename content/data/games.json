@@ -1,0 +1,18 @@
+[
+  {
+    "id": "sample-arena",
+    "name": "Sample Arena",
+    "slug": "sample-arena",
+    "image": "/images/generated/sample-arena.webp",
+    "isSample": true,
+    "imageKind": "generated"
+  },
+  {
+    "id": "sample-racer",
+    "name": "Sample Racer",
+    "slug": "sample-racer",
+    "image": "/images/generated/sample-racer.webp",
+    "isSample": true,
+    "imageKind": "generated"
+  }
+]

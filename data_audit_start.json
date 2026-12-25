@@ -1,0 +1,174 @@
+{
+  "created": "2026-12-23T15:27:26.7245423+03:00",
+  "backup": "data_backup_20261223-152725",
+  "files": [
+    {
+      "file": "data\\benchmark-sources.json",
+      "bytes": 1844,
+      "rows": 4,
+      "sha256": "4183a9974fe7659eaed8a27f0b136f0b0ea986ecfa15a7a70235da360ae3210e",
+      "error": ""
+    },
+    {
+      "file": "data\\guide-sources\\assemble-a-desktop-pc.json",
+      "bytes": 689,
+      "rows": 1,
+      "sha256": "ac6f0115ae1878602019cf183f32e7a33e2a5f90bad2c6ca2f368875d7512ffe",
+      "error": ""
+    },
+    {
+      "file": "data\\guide-sources\\bios-and-os-setup.json",
+      "bytes": 811,
+      "rows": 1,
+      "sha256": "b75d1cffbd1d93c04bc1b2a030d7edcecdd636eba54debd1f9a8975785982d3c",
+      "error": ""
+    },
+    {
+      "file": "data\\guide-sources\\choosing-pc-parts.json",
+      "bytes": 4208,
+      "rows": 1,
+      "sha256": "5fe60233782b61599e2761db0ee6ab95a4fe440fead269acb927e72993672d51",
+      "error": ""
+    },
+    {
+      "file": "data\\guide-sources\\creative-workstation-guide.json",
+      "bytes": 1723,
+      "rows": 1,
+      "sha256": "bf9b9ff1227399cd0f07ec71383d6ecf15efa3572ce6ee1ce6044318adee8e0a",
+      "error": ""
+    },
+    {
+      "file": "data\\guide-sources\\engineering-pc-guide.json",
+      "bytes": 1624,
+      "rows": 1,
+      "sha256": "500f79c15c1d9944ce573bdb01e7a97d8318abd7d7a996651dc349f623923d4a",
+      "error": ""
+    },
+    {
+      "file": "data\\guide-sources\\first-boot-hardware-checks.json",
+      "bytes": 778,
+      "rows": 1,
+      "sha256": "b87cff89f0de4bd58d18bee226c82ea3ea7573cdbd5d7ca204f0b7757ed3e99a",
+      "error": ""
+    },
+    {
+      "file": "data\\guide-sources\\gaming-pc-guide.json",
+      "bytes": 788,
+      "rows": 1,
+      "sha256": "e3ed9ef217ba4bed59142d9c52333aa911f79d42c22fd653bcfb1e17a7a691a8",
+      "error": ""
+    },
+    {
+      "file": "data\\guide-sources\\image-audit.json",
+      "bytes": 1464,
+      "rows": 1,
+      "sha256": "7ffb5c03c420f28b484bdc1d3a0f77b95ae0e74ced7bce092941743bc06bdd86",
+      "error": ""
+    },
+    {
+      "file": "data\\guide-sources\\pc-compatibility-checklist.json",
+      "bytes": 804,
+      "rows": 1,
+      "sha256": "c3bd238f26288579e51ddcce04455a692e0c248a3f07e5d7ee9cb1610d421f41",
+      "error": ""
+    },
+    {
+      "file": "data\\guide-sources\\pc-troubleshooting.json",
+      "bytes": 893,
+      "rows": 1,
+      "sha256": "8531a78bc9d35317e90398e39c8cb0ed50091709bdf9f80a7e6b229a567ba968",
+      "error": ""
+    },
+    {
+      "file": "data\\guide-sources\\planning-pc-upgrades.json",
+      "bytes": 781,
+      "rows": 1,
+      "sha256": "c13b0684add9d0049a33111936ec1bec1296df6c6a5fb7341c0c3110aeb12bf0",
+      "error": ""
+    },
+    {
+      "file": "data\\guide-sources\\programming-development-pc.json",
+      "bytes": 760,
+      "rows": 1,
+      "sha256": "f0bc9559f68aebd0c0d704ecd5320fb8c74cd60154463df5588be7dcbda09cb7",
+      "error": ""
+    },
+    {
+      "file": "data\\guide-sources\\student-pc-guide.json",
+      "bytes": 1776,
+      "rows": 1,
+      "sha256": "0db5e3fc9bba3c25935b988bd725a2194603fa7eb633a22b51542ec56f3705d2",
+      "error": ""
+    },
+    {
+      "file": "data\\processed\\blender_open_data_4_5_0.json",
+      "bytes": 143681,
+      "rows": 1,
+      "sha256": "90ccd7c20bae7f39ce89cd48685a756321524bbf7bec9c44fde4db4e899b6e3d",
+      "error": ""
+    },
+    {
+      "file": "data\\processed\\blender-scores.json",
+      "bytes": 35886,
+      "rows": 1,
+      "sha256": "d211af430dbd5236b4893d3c64e16a9c38e43d0924844d3dcc857b281854e7e0",
+      "error": ""
+    },
+    {
+      "file": "data\\processed\\gaming-benchmarks.json",
+      "bytes": 316258,
+      "rows": 1,
+      "sha256": "8ff402db5f188fda17586c5b02e28828d6a4eeff66a60a4db7dcdb741b388b44",
+      "error": ""
+    },
+    {
+      "file": "data\\raw\\pc-game-fps-games.csv",
+      "bytes": 4316424,
+      "rows": null,
+      "sha256": "5963f77870c966b6d3f32e35dc072edf34bb1cb8eea291297e5d978de8f430f6",
+      "error": "Method invocation failed because [System.Object[]] does not contain a method named 'op_Subtraction'."
+    },
+    {
+      "file": "data\\raw\\blender_open_data\\opendata-latest.zip",
+      "bytes": 103942863,
+      "rows": null,
+      "sha256": "008ad369a1310c49f2d3e9e324d059d9596878a258d7168f644b2c55c6f294d6",
+      "error": ""
+    },
+    {
+      "file": "data\\raw\\energystar\\energystar-computers-v9.json",
+      "bytes": 3754677,
+      "rows": 1853,
+      "sha256": "1c52efcc2e1f1e02a33f581cf254eba1e5170e245571c5a7feb7e60c647ead92",
+      "error": ""
+    },
+    {
+      "file": "data\\raw\\open-gpu-benchmarks\\dashboard.json",
+      "bytes": 991603,
+      "rows": 1,
+      "sha256": "be15451105fb31313579de6123fa5e41cea3b9d9c6656e42514ea7accf5ae4c4",
+      "error": ""
+    },
+    {
+      "file": "data\\raw\\open-gpu-benchmarks\\gpus.json",
+      "bytes": 1199404,
+      "rows": 1,
+      "sha256": "659d6ef203d87a92ed293fc059ce8eee77da58118b0922f74ec3da0ef0851e92",
+      "error": ""
+    },
+    {
+      "file": "data\\raw\\open-gpu-benchmarks\\official.json",
+      "bytes": 790925,
+      "rows": 1,
+      "sha256": "ce1c09a412b858f0a2db85279d5c92ea8e002ae7def5f39ca4824ea370c879d7",
+      "error": ""
+    },
+    {
+      "file": "data\\raw\\open-gpu-benchmarks\\testbenches.json",
+      "bytes": 3453,
+      "rows": 1,
+      "sha256": "1a460ccb6fe8fcbcf8ef9480fe87050c7a6dc89724a2c43e5b9cd513ed42643b",
+      "error": ""
+    }
+  ]
+}

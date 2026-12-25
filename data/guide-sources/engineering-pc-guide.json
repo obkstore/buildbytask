@@ -1,0 +1,38 @@
+{
+  "guideId": "engineering-pc-guide",
+  "checkedDate": "2026-12-22",
+  "status": "complete",
+  "reusePolicy": "Only CC0 or public-domain commercial-use sources may provide reusable data. Blender Open Data is used because its archive LICENSE.txt is CC0.",
+  "dataUsed": [
+    {
+      "id": "blender_open_data_4_5_0",
+      "name": "Blender Open Data snapshot",
+      "url": "https://opendata.blender.org/download/",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseStatement": "CC0 1.0 Universal",
+      "downloadDate": "2026-12-22",
+      "archiveSha256": "008AD369A1310C49F2D3E9E324D059D9596878A258D7168F644B2C55C6F294D6",
+      "licenseFile": "LICENSE.txt",
+      "processedFile": "data/processed/blender-scores.json",
+      "processedSha256": "D211AF430DBD5236B4893D3C64E16A9C38E43D0924844D3DCC857B281854E7E0",
+      "filter": "Complete Blender 4.5.0 single-device runs with all three scenes, at least 30 submissions per device/backend, selected CPU groups",
+      "metric": "Median of summed samples per minute per complete submission",
+      "changed": "scripts/prepare-blender.py computes one score per submission and groups by exact device and backend."
+    }
+  ],
+  "verificationOnly": [
+    {
+      "name": "Blender system requirements",
+      "url": "https://www.blender.org/download/requirements/"
+    },
+    {
+      "name": "MATLAB system requirements",
+      "url": "https://www.mathworks.com/support/requirements/matlab-system-requirements.html"
+    }
+  ],
+  "relatedGuides": [
+    "creative-workstation-guide",
+    "choosing-pc-parts",
+    "planning-pc-upgrades"
+  ]
+}

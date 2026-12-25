@@ -1,0 +1,90 @@
+{
+  "guideId": "choosing-pc-parts",
+  "checkedDate": "2026-12-22",
+  "status": "complete",
+  "reusePolicy": "Only CC0 or public-domain commercial-use sources may provide reusable data for this guide.",
+  "approvedSources": [
+    {
+      "id": "energystar_computers_v9",
+      "name": "ENERGY STAR Certified Computers V9.0",
+      "url": "https://data.energystar.gov/Active-Specifications/ENERGY-STAR-Certified-Computers-V9-0/rxdj-2c88",
+      "licenseUrl": "https://edg.epa.gov/EPA_Data_License.html",
+      "licenseStatement": "Unless otherwise specified, all data produced by the U.S EPA is by default in the public domain.",
+      "metadataCheck": "The dataset metadata points to the EPA license and has no overriding license field.",
+      "downloadDate": "2026-12-22",
+      "usedInGuide": true,
+      "usage": "Metadata and scope only. The guide explains that the records describe whole certified computers and does not import rows or numeric values.",
+      "changed": "No source rows were changed. The guide adds an original explanation of the dataset's scope for custom-build planning."
+    },
+    {
+      "id": "blender_open_data_snapshot",
+      "name": "Blender Open Data snapshot",
+      "url": "https://opendata.blender.org/download/",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseStatement": "CC0 1.0 Universal",
+      "downloadDate": "2026-12-22",
+      "archiveSha256": "008AD369A1310C49F2D3E9E324D059D9596878A258D7168F644B2C55C6F294D6",
+      "licenseFile": "LICENSE.txt",
+      "licenseCheck": "LICENSE.txt identifies CC0 1.0 Universal and permits commercial use.",
+      "usedInGuide": false,
+      "usage": "The snapshot is recorded for the guide set. This guide does not present Blender measurements.",
+      "changed": "No Blender rows were imported into this guide."
+    }
+  ],
+  "blockedSources": [
+    {
+      "id": "blender_open_data",
+      "name": "Blender Open Data",
+      "url": "https://opendata.blender.org/download/",
+      "expectedLicense": "CC0",
+      "usedInGuide": false,
+      "resolved": true,
+      "reason": "The source was initially blocked until the archive and LICENSE.txt were downloaded and checked. It is approved for the creative and engineering guides.",
+      "changed": "The verified archive is summarized into a same-version Blender 4.5.0 file with a 30-observation minimum."
+    }
+  ],
+  "excludedProjectData": [
+    {
+      "paths": ["gpu_benchmarks.csv"],
+      "reason": "No CC0 or public-domain provenance record is present in the project.",
+      "usedInGuide": false
+    },
+    {
+      "paths": ["content/data/*.json", "content/*.md"],
+      "reason": "These project data and guide files have no per-source CC0 or public-domain record that satisfies the current rule.",
+      "usedInGuide": false
+    },
+    {
+      "paths": ["content/data/productPhotos.json", "public/images/products/*"],
+      "reason": "The recorded licenses include CC BY, CC BY-SA and Free Art License entries, which are outside the current approved-source rule.",
+      "usedInGuide": false
+    },
+    {
+      "paths": ["public/images/* except public/images/placeholders/*"],
+      "reason": "No source license record was found for these existing image assets.",
+      "usedInGuide": false
+    }
+  ],
+  "verificationOnly": [
+    {
+      "name": "Intel PC building guide",
+      "url": "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html",
+      "reuse": "Technical cross-check only. No text, tables or images copied."
+    },
+    {
+      "name": "AMD Ryzen processor installation",
+      "url": "https://www.amd.com/en/resources/support-articles/faqs/CPU-Install.html",
+      "reuse": "Technical cross-check only. No text, tables or images copied."
+    },
+    {
+      "name": "ASUS motherboard BIOS update guidance",
+      "url": "https://www.asus.com/us/support/faq/1044348/",
+      "reuse": "Technical cross-check only. No text, tables or images copied."
+    },
+    {
+      "name": "Microsoft Windows 11 installation media",
+      "url": "https://www.microsoft.com/en-us/software-download/windows11",
+      "reuse": "Technical cross-check only. No text, tables or images copied."
+    }
+  ]
+}

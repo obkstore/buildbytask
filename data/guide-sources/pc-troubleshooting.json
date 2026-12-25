@@ -1,0 +1,13 @@
+{
+  "guideId": "pc-troubleshooting",
+  "checkedDate": "2026-12-22",
+  "status": "complete",
+  "reusePolicy": "Only CC0 or public-domain commercial-use sources may provide reusable data. The guide text is original and uses official pages for technical verification.",
+  "dataUsed": [],
+  "verificationOnly": [
+    {"name": "Microsoft Windows recovery options", "url": "https://support.microsoft.com/en-us/windows/recovery-options-in-windows-31ce2444-7de3-818c-d626-e3b5a3024da5"},
+    {"name": "Microsoft Windows driver guidance", "url": "https://support.microsoft.com/en-us/windows/update-drivers-manually-in-windows-ec62f46c-ff14-c91d-eead-d7126dc1f7b6"},
+    {"name": "AMD processor installation guidance", "url": "https://www.amd.com/en/resources/support-articles/faqs/CPU-Install.html"}
+  ],
+  "relatedGuides": ["first-boot-hardware-checks", "bios-and-os-setup", "planning-pc-upgrades"]
+}

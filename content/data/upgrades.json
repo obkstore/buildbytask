@@ -1,0 +1,13 @@
+[
+  {
+    "fromBuildId": "study-build",
+    "toBuildId": "first-build",
+    "status": "placeholder",
+    "reasons": {
+      "CPU": "Example platform change to AM5 with integrated graphics.",
+      "Motherboard": "The replacement CPU requires a compatible AM5 board.",
+      "RAM": "The illustrated AM5 board uses DDR5, so the DDR4 kit must also change.",
+      "SSD": "The example plan increases space for coursework and applications."
+    }
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "guideId": "student-pc-guide",
+  "checkedDate": "2026-12-22",
+  "status": "complete",
+  "reusePolicy": "Only CC0 or public-domain commercial-use sources may provide reusable data. ENERGY STAR is used because the dataset metadata points to the EPA public-domain license and contains no overriding license.",
+  "dataUsed": [
+    {
+      "id": "energystar_computers_v9",
+      "name": "ENERGY STAR Certified Computers V9.0",
+      "url": "https://data.energystar.gov/Active-Specifications/ENERGY-STAR-Certified-Computers-V9-0/rxdj-2c88",
+      "apiUrl": "https://data.energystar.gov/resource/rxdj-2c88.json?$limit=5000",
+      "licenseUrl": "https://edg.epa.gov/EPA_Data_License.html",
+      "licenseStatement": "Unless otherwise specified, all data produced by the U.S EPA is by default in the public domain.",
+      "metadataCheck": "The dataset metadata points to the EPA license and has no overriding license field.",
+      "downloadDate": "2026-12-22",
+      "sha256": "1C52EFCC2E1F1E02A33F581CF254EBA1E5170E245571C5A7FEB7E60C647EAD92",
+      "scope": "Whole-computer certified records",
+      "fieldsUsed": ["type", "model_name", "system_memory_ram_gb", "long_idle_watts", "sleep_mode_watts", "tec_of_model_kwh"],
+      "changed": "Four complete rows are displayed as clearly labelled examples. No ENERGY STAR mark is used."
+    }
+  ],
+  "verificationOnly": [
+    {"name": "Microsoft Windows 11 installation media", "url": "https://www.microsoft.com/en-us/software-download/windows11"},
+    {"name": "Microsoft Windows backup and recovery", "url": "https://support.microsoft.com/en-us/windows/experience/backup-recovery/backup-restore-and-recovery-in-windows"}
+  ],
+  "relatedGuides": ["programming-development-pc", "first-boot-hardware-checks", "bios-and-os-setup"]
+}

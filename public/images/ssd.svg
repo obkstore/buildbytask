@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="title desc">
+  <title id="title">Storage drive illustration</title><desc id="desc">A local illustration of a fast storage drive and organized project files.</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111722"/><stop offset="1" stop-color="#2b2231"/></linearGradient><linearGradient id="drive" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2d4050"/><stop offset="1" stop-color="#16212c"/></linearGradient></defs>
+  <rect width="900" height="600" rx="30" fill="url(#bg)"/><g transform="translate(160 105)"><rect x="0" y="0" width="580" height="300" rx="24" fill="url(#drive)" stroke="#f4e4d0" stroke-opacity=".72" stroke-width="4"/><rect x="34" y="34" width="512" height="174" rx="14" fill="#131b25"/>
+  <path d="M80 91h130M80 137h250M80 183h195" stroke="#ffbf73" stroke-width="12" stroke-linecap="round"/><circle cx="462" cy="121" r="36" fill="none" stroke="#ffbf73" stroke-width="6"/><path d="M462 94v31l20 15" fill="none" stroke="#f4e4d0" stroke-width="5" stroke-linecap="round"/><path d="M54 250h30m28 0h30m28 0h30m28 0h30m28 0h30m28 0h30m28 0h30m28 0h30" stroke="#f4e4d0" stroke-opacity=".55" stroke-width="10" stroke-linecap="round"/></g>
+  <text x="160" y="488" fill="#f4e4d0" font-family="Arial, sans-serif" font-size="44" font-weight="700">Keep active work close</text><text x="162" y="535" fill="#ffbf73" font-family="Arial, sans-serif" font-size="24" letter-spacing="4">PROJECTS • CACHE • BACKUPS</text>
+</svg>

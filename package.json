@@ -1,0 +1,13 @@
+{
+  "name": "build-by-task",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {"node": ">=24 <25"},
+  "scripts": {"dev": "next dev", "generate:data": "node scripts/generate-data.mjs", "validate:catalog": "node scripts/validate-catalog.mjs", "validate:benchmarks": "node scripts/validate-benchmarks.mjs", "validate:gaming-pilot": "node scripts/validate-gaming-pilot.mjs", "validate:expanded-builds": "node scripts/validate-expanded-builds.mjs", "validate:data": "npm run validate:catalog && npm run validate:benchmarks && npm run generate:data && node scripts/validate-data.mjs", "prebuild": "npm run generate:data", "build": "next build --webpack", "test": "node --test \"tests/*.test.mjs\" && node tests/explorer.mjs && node tests/learning.mjs && node tests/reference-builds.mjs", "check:static": "node scripts/check-static-output.mjs", "check": "npm run validate:data && npm run validate:gaming-pilot && npm run validate:expanded-builds && npm run build && npm test && npm run check:static", "optimize:images": "node scripts/optimize-images.mjs", "sync:benchmarks": "node scripts/sync-benchmark-products.mjs", "enrich:specs": "node scripts/enrich-source-limited.mjs", "add:laptops": "node scripts/add-laptops.mjs", "import:affiliate-links": "node scripts/import-affiliate-links.mjs"},
+  "dependencies": {
+    "next": "^16.2.0", "react": "^19.2.0", "react-dom": "^19.2.0",
+    "gray-matter": "^4.0.3", "remark": "^15.0.1", "remark-gfm": "^4.0.1", "remark-html": "^16.0.1",
+    "@fontsource/barlow-condensed": "^5.2.0", "@fontsource/inter": "^5.2.0", "@fontsource/ibm-plex-mono": "^5.2.0"
+  }
+}

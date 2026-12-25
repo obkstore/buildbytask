@@ -1,0 +1,13 @@
+{
+  "guideId": "gaming-pc-guide",
+  "checkedDate": "2026-12-22",
+  "status": "complete",
+  "reusePolicy": "Only CC0 or public-domain commercial-use sources may provide reusable data. The guide text is original and does not import benchmark values.",
+  "dataUsed": [],
+  "verificationOnly": [
+    {"name": "Intel PC building guide", "url": "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html"},
+    {"name": "Microsoft Windows 11 installation media", "url": "https://www.microsoft.com/en-us/software-download/windows11"},
+    {"name": "AMD processor installation guidance", "url": "https://www.amd.com/en/resources/support-articles/faqs/CPU-Install.html"}
+  ],
+  "relatedGuides": ["choosing-pc-parts", "assemble-a-desktop-pc", "planning-pc-upgrades"]
+}

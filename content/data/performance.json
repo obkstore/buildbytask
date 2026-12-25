@@ -1,0 +1,200 @@
+[
+  {
+    "buildId": "first-build",
+    "gameId": "sample-arena",
+    "resolution": "1080p",
+    "fps": null,
+    "settings": "Preset awaiting selection",
+    "source": null,
+    "sourceUrl": null,
+    "lastVerified": null,
+    "status": "placeholder"
+  },
+  {
+    "buildId": "first-build",
+    "gameId": "sample-arena",
+    "resolution": "1440p",
+    "fps": null,
+    "settings": "Preset awaiting selection",
+    "source": null,
+    "sourceUrl": null,
+    "lastVerified": null,
+    "status": "placeholder"
+  },
+  {
+    "buildId": "first-build",
+    "gameId": "sample-arena",
+    "resolution": "4K",
+    "fps": null,
+    "settings": "Preset awaiting selection",
+    "source": null,
+    "sourceUrl": null,
+    "lastVerified": null,
+    "status": "placeholder"
+  },
+  {
+    "buildId": "first-build",
+    "gameId": "sample-racer",
+    "resolution": "1080p",
+    "fps": null,
+    "settings": "Preset awaiting selection",
+    "source": null,
+    "sourceUrl": null,
+    "lastVerified": null,
+    "status": "placeholder"
+  },
+  {
+    "buildId": "first-build",
+    "gameId": "sample-racer",
+    "resolution": "1440p",
+    "fps": null,
+    "settings": "Preset awaiting selection",
+    "source": null,
+    "sourceUrl": null,
+    "lastVerified": null,
+    "status": "placeholder"
+  },
+  {
+    "buildId": "first-build",
+    "gameId": "sample-racer",
+    "resolution": "4K",
+    "fps": null,
+    "settings": "Preset awaiting selection",
+    "source": null,
+    "sourceUrl": null,
+    "lastVerified": null,
+    "status": "placeholder"
+  },
+  {
+    "buildId": "gaming-rx6600-reference",
+    "gameId": "sample-arena",
+    "resolution": "1080p",
+    "fps": null,
+    "settings": "Preset awaiting selection",
+    "source": null,
+    "sourceUrl": null,
+    "lastVerified": null,
+    "status": "placeholder"
+  },
+  {
+    "buildId": "gaming-rx6600-reference",
+    "gameId": "sample-arena",
+    "resolution": "1440p",
+    "fps": null,
+    "settings": "Preset awaiting selection",
+    "source": null,
+    "sourceUrl": null,
+    "lastVerified": null,
+    "status": "placeholder"
+  },
+  {
+    "buildId": "gaming-rx6600-reference",
+    "gameId": "sample-arena",
+    "resolution": "4K",
+    "fps": null,
+    "settings": "Preset awaiting selection",
+    "source": null,
+    "sourceUrl": null,
+    "lastVerified": null,
+    "status": "placeholder"
+  },
+  {
+    "buildId": "gaming-rx6600-reference",
+    "gameId": "sample-racer",
+    "resolution": "1080p",
+    "fps": null,
+    "settings": "Preset awaiting selection",
+    "source": null,
+    "sourceUrl": null,
+    "lastVerified": null,
+    "status": "placeholder"
+  },
+  {
+    "buildId": "gaming-rx6600-reference",
+    "gameId": "sample-racer",
+    "resolution": "1440p",
+    "fps": null,
+    "settings": "Preset awaiting selection",
+    "source": null,
+    "sourceUrl": null,
+    "lastVerified": null,
+    "status": "placeholder"
+  },
+  {
+    "buildId": "gaming-rx6600-reference",
+    "gameId": "sample-racer",
+    "resolution": "4K",
+    "fps": null,
+    "settings": "Preset awaiting selection",
+    "source": null,
+    "sourceUrl": null,
+    "lastVerified": null,
+    "status": "placeholder"
+  },
+  {
+    "buildId": "gaming-rtx4070-reference",
+    "gameId": "sample-arena",
+    "resolution": "1080p",
+    "fps": null,
+    "settings": "Preset awaiting selection",
+    "source": null,
+    "sourceUrl": null,
+    "lastVerified": null,
+    "status": "placeholder"
+  },
+  {
+    "buildId": "gaming-rtx4070-reference",
+    "gameId": "sample-arena",
+    "resolution": "1440p",
+    "fps": null,
+    "settings": "Preset awaiting selection",
+    "source": null,
+    "sourceUrl": null,
+    "lastVerified": null,
+    "status": "placeholder"
+  },
+  {
+    "buildId": "gaming-rtx4070-reference",
+    "gameId": "sample-arena",
+    "resolution": "4K",
+    "fps": null,
+    "settings": "Preset awaiting selection",
+    "source": null,
+    "sourceUrl": null,
+    "lastVerified": null,
+    "status": "placeholder"
+  },
+  {
+    "buildId": "gaming-rtx4070-reference",
+    "gameId": "sample-racer",
+    "resolution": "1080p",
+    "fps": null,
+    "settings": "Preset awaiting selection",
+    "source": null,
+    "sourceUrl": null,
+    "lastVerified": null,
+    "status": "placeholder"
+  },
+  {
+    "buildId": "gaming-rtx4070-reference",
+    "gameId": "sample-racer",
+    "resolution": "1440p",
+    "fps": null,
+    "settings": "Preset awaiting selection",
+    "source": null,
+    "sourceUrl": null,
+    "lastVerified": null,
+    "status": "placeholder"
+  },
+  {
+    "buildId": "gaming-rtx4070-reference",
+    "gameId": "sample-racer",
+    "resolution": "4K",
+    "fps": null,
+    "settings": "Preset awaiting selection",
+    "source": null,
+    "sourceUrl": null,
+    "lastVerified": null,
+    "status": "placeholder"
+  }
+]

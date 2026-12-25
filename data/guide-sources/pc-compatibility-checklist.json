@@ -1,0 +1,13 @@
+{
+  "guideId": "pc-compatibility-checklist",
+  "checkedDate": "2026-12-22",
+  "status": "complete",
+  "reusePolicy": "Only CC0 or public-domain commercial-use sources may provide reusable data. The guide text is original and uses official pages for technical verification.",
+  "dataUsed": [],
+  "verificationOnly": [
+    {"name": "Intel PC building guide", "url": "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html"},
+    {"name": "AMD Ryzen processor installation", "url": "https://www.amd.com/en/resources/support-articles/faqs/CPU-Install.html"},
+    {"name": "ASUS motherboard support and BIOS guidance", "url": "https://www.asus.com/us/support/faq/1044348/"}
+  ],
+  "relatedGuides": ["choosing-pc-parts", "assemble-a-desktop-pc", "first-boot-hardware-checks"]
+}

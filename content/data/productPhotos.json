@@ -1,0 +1,106 @@
+{
+  "amd-ryzen-5-3400g": {
+    "image": "/images/products/3400.webp",
+    "label": "Ryzen 5 3400G heat spreader",
+    "author": "Phiarc",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:AMD_Ryzen_5_3400G.jpg",
+    "title": "AMD Ryzen 5 3400G.jpg"
+  },
+  "cpu-am4": {
+    "image": "/images/products/5600a.webp",
+    "label": "Ryzen 5 5600G heat spreader",
+    "author": "FritzchensFritz",
+    "license": "CC0 1.0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:AMD%407nm%40Zen3%40Cezanne%40Ryzen_5_5600G%40100-000000252_EF_2127SUS_9JP9827S10002_DSCx1.jpg",
+    "title": "AMD@7nm@Zen3@Cezanne@Ryzen 5 5600G@100-000000252 EF 2127SUS 9JP9827S10002 DSCx1.jpg"
+  },
+  "cpu-am5": {
+    "image": "/images/products/8600.webp",
+    "label": "Ryzen 5 8600G box on the right, beside the 8700G",
+    "author": "Мой Компьютер",
+    "license": "CC BY 3.0",
+    "terms": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Video_zu_den_AMD_Ryzen_8000-CPUs_%28%D0%9C%D0%BE%D0%B9_%D0%9A%D0%BE%D0%BC%D0%BF%D1%8C%D1%8E%D1%82%D0%B5%D1%80%29_11.png",
+    "title": "Video zu den AMD Ryzen 8000-CPUs (Мой Компьютер) 11.png",
+    "video": "https://www.youtube.com/watch?v=ClGiK7JIfhQ"
+  },
+  "amd-ryzen-7-9800x3d": {
+    "image": "/images/products/9800e.webp",
+    "label": "Ryzen 7 9800X3D in its protective tray",
+    "author": "ZMASLO",
+    "license": "CC BY 3.0",
+    "terms": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Video_zum_AMD_Ryzen_7_9800X3D_%28ZMASLO%29_27.png",
+    "title": "Video zum AMD Ryzen 7 9800X3D (ZMASLO) 27.png",
+    "video": "https://www.youtube.com/watch?v=JWUrBj2W9J4"
+  },
+  "amd-ryzen-9-7950x3d": {
+    "image": "/images/products/7950.webp",
+    "label": "Ryzen 9 7950X3D on the far right of the processor lineup",
+    "author": "Memory PC",
+    "license": "CC BY 3.0",
+    "terms": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:AMD_Ryzen_7000-Serie_-_Der_ultimative_CPU_und_Mainboard_Vergleich_%28Memory_PC%29_18.png",
+    "title": "AMD Ryzen 7000-Serie - Der ultimative CPU und Mainboard Vergleich (Memory PC) 18.png",
+    "video": "https://www.youtube.com/watch?v=87Yh5QWJZNc"
+  },
+  "intel-core-i9-12900k": {
+    "image": "/images/products/12900.webp",
+    "label": "Core i9-12900K retail packaging",
+    "author": "Rainer Knäpper",
+    "license": "Free Art License",
+    "terms": "https://artlibre.org/licence/lal/en/",
+    "source": "https://commons.wikimedia.org/wiki/File:Intel_core_i9-12900k_verkaufsverpackung_IMGP6274_smial_wp.jpg",
+    "title": "Intel core i9-12900k verkaufsverpackung IMGP6274 smial wp.jpg"
+  },
+  "nvidia-geforce-rtx-3060": {
+    "image": "/images/products/3060.webp",
+    "label": "Zotac RTX 3060 12 GB LHR variant",
+    "author": "Qurren",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Zotac_GeForce_RTX_3060_12GB_VRAM_LHR_video_card.jpg",
+    "title": "Zotac GeForce RTX 3060 12GB VRAM LHR video card.jpg"
+  },
+  "nvidia-geforce-rtx-4070": {
+    "image": "/images/products/4070.webp",
+    "label": "Gigabyte RTX 4070 Aero OC 12 GB variant",
+    "author": "Jacek Halicki",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:2023_Gigabyte_GeForce_RTX_4070_Aero_OC_12GB_%284%29.jpg",
+    "title": "2023 Gigabyte GeForce RTX 4070 Aero OC 12GB (4).jpg"
+  },
+  "nvidia-geforce-rtx-4080": {
+    "image": "/images/products/4080.webp",
+    "label": "Gigabyte AORUS RTX 4080 Master 16 GB installed in a PC",
+    "author": "CU6UP9K",
+    "license": "CC BY 3.0",
+    "terms": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Gigabyte_AORUS_GeForce_RTX_4080_16GB_MASTER.webm",
+    "title": "Gigabyte AORUS GeForce RTX 4080 16GB MASTER.webm",
+    "video": "https://www.youtube.com/watch?v=Lum4Evia_DI"
+  },
+  "fractal-design-torrent": {
+    "image": "/images/products/torrent.webp",
+    "label": "Fractal Design Torrent in white, front grille and side opening",
+    "author": "Archetype Origins",
+    "license": "CC BY 3.0",
+    "terms": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Legendary_Fractal_Torrent_Airflow_Case_PC_Build._%28Intel_i7-14700kf_-_RTX_4070_Ti_Super%29.webm",
+    "title": "Legendary Fractal Torrent Airflow Case PC Build. (Intel i7-14700kf - RTX 4070 Ti Super).webm",
+    "video": "https://www.youtube.com/watch?v=NMW8fONPn_c"
+  },
+  "seagate-expansion-portable-2-tb": {
+    "image": "/images/products/drive.webp",
+    "label": "Seagate Expansion Portable 2 TB with USB cable",
+    "author": "Retired electrician",
+    "license": "CC0 1.0",
+    "terms": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Seagate_Expansion_2TB_USB_HDD_05.jpg",
+    "title": "Seagate Expansion 2TB USB HDD 05.jpg"
+  }
+}

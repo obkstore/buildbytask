@@ -1,0 +1,13 @@
+{
+  "guideId": "first-boot-hardware-checks",
+  "checkedDate": "2026-12-22",
+  "status": "complete",
+  "reusePolicy": "Only CC0 or public-domain commercial-use sources may provide reusable data. The guide text is original and uses official pages for technical verification.",
+  "dataUsed": [],
+  "verificationOnly": [
+    {"name": "Microsoft Windows 11 installation media", "url": "https://www.microsoft.com/en-us/software-download/windows11"},
+    {"name": "ASUS motherboard BIOS support", "url": "https://www.asus.com/us/support/faq/1044348/"},
+    {"name": "Intel PC building guide", "url": "https://www.intel.com/content/www/us/en/gaming/resources/how-to-build-a-gaming-pc.html"}
+  ],
+  "relatedGuides": ["assemble-a-desktop-pc", "bios-and-os-setup", "pc-troubleshooting"]
+}

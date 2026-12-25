@@ -1,0 +1,1546 @@
+{
+  "blenderVersion": "4.5.0",
+  "minimumSampleSize": 30,
+  "scenes": [
+    "classroom",
+    "junkshop",
+    "monster"
+  ],
+  "metric": "Median of summed samples per minute per complete submission",
+  "archive": "opendata-2026-12-22-000000+0000.jsonl",
+  "archiveSha256": "008ad369a1310c49f2d3e9e324d059d9596878a258d7168f644b2c55c6f294d6",
+  "url": "https://opendata.blender.org/download/",
+  "license": "CC0-1.0",
+  "groups": [
+    {
+      "deviceType": "CPU",
+      "deviceName": "11th Gen Intel Core i5-1135G7 @ 2.40GHz",
+      "sampleSize": 78,
+      "score": 47.1
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "11th Gen Intel Core i5-11400H @ 2.70GHz",
+      "sampleSize": 68,
+      "score": 104.2
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "11th Gen Intel Core i7-1165G7 @ 2.80GHz",
+      "sampleSize": 75,
+      "score": 53.9
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "11th Gen Intel Core i7-11800H @ 2.30GHz",
+      "sampleSize": 52,
+      "score": 123.3
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "12th Gen Intel Core i5-12400F",
+      "sampleSize": 97,
+      "score": 154.4
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "12th Gen Intel Core i5-12450H",
+      "sampleSize": 37,
+      "score": 110.2
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "12th Gen Intel Core i5-12450HX",
+      "sampleSize": 33,
+      "score": 134.4
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "12th Gen Intel Core i5-12500H",
+      "sampleSize": 71,
+      "score": 140.3
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "12th Gen Intel Core i5-12600K",
+      "sampleSize": 44,
+      "score": 222.4
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "12th Gen Intel Core i5-12600KF",
+      "sampleSize": 74,
+      "score": 272.1
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "12th Gen Intel Core i7-12650H",
+      "sampleSize": 32,
+      "score": 153.0
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "12th Gen Intel Core i7-12700H",
+      "sampleSize": 73,
+      "score": 174.9
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "12th Gen Intel Core i7-12700K",
+      "sampleSize": 117,
+      "score": 285.8
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "12th Gen Intel Core i7-12700KF",
+      "sampleSize": 101,
+      "score": 292.4
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "12th Gen Intel Core i9-12900K",
+      "sampleSize": 68,
+      "score": 353.6
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "13th Gen Intel Core i5-13400F",
+      "sampleSize": 87,
+      "score": 205.4
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "13th Gen Intel Core i5-13420H",
+      "sampleSize": 50,
+      "score": 121.0
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "13th Gen Intel Core i5-13450HX",
+      "sampleSize": 111,
+      "score": 206.1
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "13th Gen Intel Core i5-13600K",
+      "sampleSize": 35,
+      "score": 302.3
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "13th Gen Intel Core i5-13600KF",
+      "sampleSize": 45,
+      "score": 299.8
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "13th Gen Intel Core i7-13620H",
+      "sampleSize": 70,
+      "score": 157.8
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "13th Gen Intel Core i7-13650HX",
+      "sampleSize": 89,
+      "score": 214.0
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "13th Gen Intel Core i7-13700H",
+      "sampleSize": 37,
+      "score": 177.6
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "13th Gen Intel Core i7-13700K",
+      "sampleSize": 120,
+      "score": 386.4
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "13th Gen Intel Core i7-13700KF",
+      "sampleSize": 90,
+      "score": 362.8
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "13th Gen Intel Core i9-13900H",
+      "sampleSize": 66,
+      "score": 185.2
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "13th Gen Intel Core i9-13900HX",
+      "sampleSize": 105,
+      "score": 367.4
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "13th Gen Intel Core i9-13900K",
+      "sampleSize": 79,
+      "score": 484.4
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "13th Gen Intel Core i9-13900KF",
+      "sampleSize": 62,
+      "score": 485.2
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD RYZEN AI MAX+ 395 w/ Radeon 8060S",
+      "sampleSize": 64,
+      "score": 492.4
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 5 2600 Six-Core Processor",
+      "sampleSize": 68,
+      "score": 107.1
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 5 3500U with Radeon Vega Mobile Gfx",
+      "sampleSize": 36,
+      "score": 40.6
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 5 3600 6-Core Processor",
+      "sampleSize": 156,
+      "score": 130.3
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 5 5500",
+      "sampleSize": 97,
+      "score": 138.7
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 5 5500U with Radeon Graphics",
+      "sampleSize": 49,
+      "score": 90.8
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 5 5600 6-Core Processor",
+      "sampleSize": 130,
+      "score": 149.9
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 5 5600G with Radeon Graphics",
+      "sampleSize": 165,
+      "score": 145.6
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 5 5600GT with Radeon Graphics",
+      "sampleSize": 30,
+      "score": 157.2
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 5 5600H with Radeon Graphics",
+      "sampleSize": 51,
+      "score": 118.2
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 5 5600X 6-Core Processor",
+      "sampleSize": 244,
+      "score": 151.2
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 5 7500F 6-Core Processor",
+      "sampleSize": 94,
+      "score": 194.2
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 5 7600 6-Core Processor",
+      "sampleSize": 70,
+      "score": 198.1
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 5 7600X 6-Core Processor",
+      "sampleSize": 144,
+      "score": 204.0
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 5 7600X3D 6-Core Processor",
+      "sampleSize": 39,
+      "score": 239.8
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 5 9600X 6-Core Processor",
+      "sampleSize": 325,
+      "score": 262.7
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 7 250 w/ Radeon 780M Graphics",
+      "sampleSize": 30,
+      "score": 204.5
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 7 2700X Eight-Core Processor",
+      "sampleSize": 38,
+      "score": 144.3
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 7 3700X 8-Core Processor",
+      "sampleSize": 105,
+      "score": 173.7
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 7 4700U with Radeon Graphics",
+      "sampleSize": 34,
+      "score": 47.3
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 7 5700G with Radeon Graphics",
+      "sampleSize": 49,
+      "score": 187.8
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 7 5700X 8-Core Processor",
+      "sampleSize": 424,
+      "score": 214.4
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 7 5700X3D 8-Core Processor",
+      "sampleSize": 66,
+      "score": 186.8
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 7 5800H with Radeon Graphics",
+      "sampleSize": 64,
+      "score": 152.7
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 7 5800X 8-Core Processor",
+      "sampleSize": 323,
+      "score": 207.2
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 7 5800X3D 8-Core Processor",
+      "sampleSize": 128,
+      "score": 209.5
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 7 5800XT 8-Core Processor",
+      "sampleSize": 91,
+      "score": 212.9
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 7 7435HS",
+      "sampleSize": 75,
+      "score": 189.4
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 7 7700 8-Core Processor",
+      "sampleSize": 156,
+      "score": 265.9
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 7 7700X 8-Core Processor",
+      "sampleSize": 134,
+      "score": 279.0
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 7 7735HS with Radeon Graphics",
+      "sampleSize": 67,
+      "score": 174.0
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 7 7800X3D 8-Core Processor",
+      "sampleSize": 362,
+      "score": 264.0
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 7 7840HS w/ Radeon 780M Graphics",
+      "sampleSize": 49,
+      "score": 211.1
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 7 8700G w/ Radeon 780M Graphics",
+      "sampleSize": 34,
+      "score": 250.2
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 7 8845HS w/ Radeon 780M Graphics",
+      "sampleSize": 46,
+      "score": 216.8
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 7 9700X 8-Core Processor",
+      "sampleSize": 439,
+      "score": 309.3
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 7 9800X3D 8-Core Processor",
+      "sampleSize": 1084,
+      "score": 333.9
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 9 3900X 12-Core Processor",
+      "sampleSize": 124,
+      "score": 268.3
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 9 3950X 16-Core Processor",
+      "sampleSize": 47,
+      "score": 353.3
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 9 5900HX with Radeon Graphics",
+      "sampleSize": 32,
+      "score": 157.5
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 9 5900X 12-Core Processor",
+      "sampleSize": 299,
+      "score": 305.9
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 9 5900XT 16-Core Processor",
+      "sampleSize": 78,
+      "score": 363.4
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 9 5950X 16-Core Processor",
+      "sampleSize": 492,
+      "score": 391.4
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 9 6900HS with Radeon Graphics",
+      "sampleSize": 34,
+      "score": 178.3
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 9 7900 12-Core Processor",
+      "sampleSize": 143,
+      "score": 411.1
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 9 7900X 12-Core Processor",
+      "sampleSize": 162,
+      "score": 413.9
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 9 7900X3D 12-Core Processor",
+      "sampleSize": 31,
+      "score": 402.0
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 9 7945HX with Radeon Graphics",
+      "sampleSize": 54,
+      "score": 483.2
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 9 7950X 16-Core Processor",
+      "sampleSize": 246,
+      "score": 550.7
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 9 7950X3D 16-Core Processor",
+      "sampleSize": 211,
+      "score": 540.3
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 9 8940HX with Radeon Graphics",
+      "sampleSize": 39,
+      "score": 470.6
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 9 9900X 12-Core Processor",
+      "sampleSize": 383,
+      "score": 501.1
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 9 9900X3D 12-Core Processor",
+      "sampleSize": 33,
+      "score": 473.1
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 9 9950X 16-Core Processor",
+      "sampleSize": 624,
+      "score": 625.4
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 9 9950X3D 16-Core Processor",
+      "sampleSize": 1325,
+      "score": 663.1
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen 9 9955HX3D 16-Core Processor",
+      "sampleSize": 85,
+      "score": 521.5
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen AI 7 350 w/ Radeon 860M",
+      "sampleSize": 59,
+      "score": 197.7
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen AI 9 HX 370 w/ Radeon 890M",
+      "sampleSize": 76,
+      "score": 300.2
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen Threadripper 7960X 24-Cores",
+      "sampleSize": 33,
+      "score": 916.7
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen Threadripper 7970X 32-Cores",
+      "sampleSize": 147,
+      "score": 1304.9
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "AMD Ryzen Threadripper 7980X 64-Cores",
+      "sampleSize": 56,
+      "score": 1870.7
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Apple M1",
+      "sampleSize": 105,
+      "score": 95.4
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Apple M1 Max",
+      "sampleSize": 50,
+      "score": 210.6
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Apple M1 Pro",
+      "sampleSize": 63,
+      "score": 177.0
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Apple M2",
+      "sampleSize": 65,
+      "score": 112.1
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Apple M2 Max",
+      "sampleSize": 37,
+      "score": 260.6
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Apple M2 Pro",
+      "sampleSize": 40,
+      "score": 205.8
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Apple M3",
+      "sampleSize": 50,
+      "score": 125.6
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Apple M3 Max",
+      "sampleSize": 52,
+      "score": 401.6
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Apple M3 Pro",
+      "sampleSize": 45,
+      "score": 226.4
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Apple M4",
+      "sampleSize": 258,
+      "score": 223.5
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Apple M4 Max",
+      "sampleSize": 134,
+      "score": 470.1
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Apple M4 Pro",
+      "sampleSize": 171,
+      "score": 343.6
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Apple M5",
+      "sampleSize": 51,
+      "score": 274.9
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Genuine Intel 0000",
+      "sampleSize": 32,
+      "score": 262.5
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Intel Core Ultra 7 155H",
+      "sampleSize": 59,
+      "score": 151.4
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Intel Core Ultra 7 255H",
+      "sampleSize": 30,
+      "score": 212.9
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Intel Core Ultra 7 255HX",
+      "sampleSize": 41,
+      "score": 397.0
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Intel Core Ultra 7 258V",
+      "sampleSize": 35,
+      "score": 123.8
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Intel Core Ultra 7 265K",
+      "sampleSize": 277,
+      "score": 478.0
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Intel Core Ultra 7 265KF",
+      "sampleSize": 67,
+      "score": 475.0
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Intel Core Ultra 9 185H",
+      "sampleSize": 32,
+      "score": 206.7
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Intel Core Ultra 9 275HX",
+      "sampleSize": 229,
+      "score": 456.5
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Intel Core Ultra 9 285H",
+      "sampleSize": 54,
+      "score": 225.8
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Intel Core Ultra 9 285K",
+      "sampleSize": 280,
+      "score": 562.0
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Intel Core i3-4130 CPU @ 3.40GHz",
+      "sampleSize": 58,
+      "score": 22.9
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Intel Core i5-10300H CPU @ 2.50GHz",
+      "sampleSize": 33,
+      "score": 63.4
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Intel Core i5-1035G1 CPU @ 1.00GHz",
+      "sampleSize": 44,
+      "score": 38.5
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Intel Core i5-10400F CPU @ 2.90GHz",
+      "sampleSize": 37,
+      "score": 113.7
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Intel Core i5-14400F",
+      "sampleSize": 45,
+      "score": 202.4
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Intel Core i5-14600K",
+      "sampleSize": 101,
+      "score": 299.9
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Intel Core i5-14600KF",
+      "sampleSize": 76,
+      "score": 309.6
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Intel Core i7-10700 CPU @ 2.90GHz",
+      "sampleSize": 46,
+      "score": 157.6
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Intel Core i7-10700K CPU @ 3.80GHz",
+      "sampleSize": 34,
+      "score": 180.2
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Intel Core i7-10750H CPU @ 2.60GHz",
+      "sampleSize": 32,
+      "score": 90.1
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Intel Core i7-14650HX",
+      "sampleSize": 70,
+      "score": 282.8
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Intel Core i7-14700",
+      "sampleSize": 38,
+      "score": 299.9
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Intel Core i7-14700F",
+      "sampleSize": 46,
+      "score": 294.7
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Intel Core i7-14700HX",
+      "sampleSize": 91,
+      "score": 334.9
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Intel Core i7-14700K",
+      "sampleSize": 103,
+      "score": 441.3
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Intel Core i7-14700KF",
+      "sampleSize": 121,
+      "score": 444.3
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Intel Core i7-6700K CPU @ 4.00GHz",
+      "sampleSize": 35,
+      "score": 84.9
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Intel Core i7-7700 CPU @ 3.60GHz",
+      "sampleSize": 31,
+      "score": 71.9
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Intel Core i7-7700K CPU @ 4.20GHz",
+      "sampleSize": 36,
+      "score": 88.7
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Intel Core i7-8665U CPU @ 1.90GHz",
+      "sampleSize": 38,
+      "score": 47.5
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Intel Core i7-8700 CPU @ 3.20GHz",
+      "sampleSize": 36,
+      "score": 114.8
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Intel Core i7-8700K CPU @ 3.70GHz",
+      "sampleSize": 42,
+      "score": 122.4
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Intel Core i7-8750H CPU @ 2.20GHz",
+      "sampleSize": 35,
+      "score": 83.6
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Intel Core i7-9700K CPU @ 3.60GHz",
+      "sampleSize": 41,
+      "score": 136.2
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Intel Core i7-9750H CPU @ 2.60GHz",
+      "sampleSize": 63,
+      "score": 90.2
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Intel Core i9-14900HX",
+      "sampleSize": 84,
+      "score": 331.7
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Intel Core i9-14900K",
+      "sampleSize": 272,
+      "score": 507.6
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Intel Core i9-14900KF",
+      "sampleSize": 65,
+      "score": 496.0
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Intel Core i9-14900KS",
+      "sampleSize": 30,
+      "score": 521.9
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Intel Core i9-9900K CPU @ 3.60GHz",
+      "sampleSize": 56,
+      "score": 169.7
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Intel Xeon CPU E5-2680 v4 @ 2.40GHz",
+      "sampleSize": 32,
+      "score": 230.6
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz",
+      "sampleSize": 33,
+      "score": 98.9
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Intel(R) Core(TM) i9-9880H CPU @ 2.30GHz",
+      "sampleSize": 31,
+      "score": 126.7
+    },
+    {
+      "deviceType": "CPU",
+      "deviceName": "Intel(R) Core(TM) i9-9980HK CPU @ 2.40GHz",
+      "sampleSize": 33,
+      "score": 124.5
+    },
+    {
+      "deviceType": "HIP",
+      "deviceName": "AMD Radeon 780M Graphics",
+      "sampleSize": 38,
+      "score": 244.1
+    },
+    {
+      "deviceType": "HIP",
+      "deviceName": "AMD Radeon Graphics",
+      "sampleSize": 118,
+      "score": 1666.6
+    },
+    {
+      "deviceType": "HIP",
+      "deviceName": "AMD Radeon RX 5700 XT",
+      "sampleSize": 53,
+      "score": 962.5
+    },
+    {
+      "deviceType": "HIP",
+      "deviceName": "AMD Radeon RX 6600",
+      "sampleSize": 89,
+      "score": 933.3
+    },
+    {
+      "deviceType": "HIP",
+      "deviceName": "AMD Radeon RX 6600 XT",
+      "sampleSize": 39,
+      "score": 1050.5
+    },
+    {
+      "deviceType": "HIP",
+      "deviceName": "AMD Radeon RX 6700 XT",
+      "sampleSize": 85,
+      "score": 1462.1
+    },
+    {
+      "deviceType": "HIP",
+      "deviceName": "AMD Radeon RX 6800",
+      "sampleSize": 36,
+      "score": 1872.3
+    },
+    {
+      "deviceType": "HIP",
+      "deviceName": "AMD Radeon RX 6800 XT",
+      "sampleSize": 42,
+      "score": 2406.1
+    },
+    {
+      "deviceType": "HIP",
+      "deviceName": "AMD Radeon RX 6900 XT",
+      "sampleSize": 56,
+      "score": 2603.4
+    },
+    {
+      "deviceType": "HIP",
+      "deviceName": "AMD Radeon RX 6950 XT",
+      "sampleSize": 35,
+      "score": 2623.1
+    },
+    {
+      "deviceType": "HIP",
+      "deviceName": "AMD Radeon RX 7600",
+      "sampleSize": 75,
+      "score": 1156.6
+    },
+    {
+      "deviceType": "HIP",
+      "deviceName": "AMD Radeon RX 7600 XT",
+      "sampleSize": 31,
+      "score": 1249.6
+    },
+    {
+      "deviceType": "HIP",
+      "deviceName": "AMD Radeon RX 7600S",
+      "sampleSize": 33,
+      "score": 949.5
+    },
+    {
+      "deviceType": "HIP",
+      "deviceName": "AMD Radeon RX 7800 XT",
+      "sampleSize": 98,
+      "score": 2457.5
+    },
+    {
+      "deviceType": "HIP",
+      "deviceName": "AMD Radeon RX 7900 GRE",
+      "sampleSize": 44,
+      "score": 2897.9
+    },
+    {
+      "deviceType": "HIP",
+      "deviceName": "AMD Radeon RX 7900 XT",
+      "sampleSize": 123,
+      "score": 3635.8
+    },
+    {
+      "deviceType": "HIP",
+      "deviceName": "AMD Radeon RX 7900 XTX",
+      "sampleSize": 219,
+      "score": 4340.5
+    },
+    {
+      "deviceType": "HIP",
+      "deviceName": "AMD Radeon RX 9060 XT",
+      "sampleSize": 214,
+      "score": 1615.1
+    },
+    {
+      "deviceType": "HIP",
+      "deviceName": "AMD Radeon RX 9070",
+      "sampleSize": 90,
+      "score": 2840.5
+    },
+    {
+      "deviceType": "HIP",
+      "deviceName": "AMD Radeon RX 9070 XT",
+      "sampleSize": 676,
+      "score": 3279.2
+    },
+    {
+      "deviceType": "HIP",
+      "deviceName": "AMD Radeon(TM) 8060S Graphics",
+      "sampleSize": 35,
+      "score": 1346.1
+    },
+    {
+      "deviceType": "HIP",
+      "deviceName": "AMD Radeon(TM) 890M Graphics",
+      "sampleSize": 31,
+      "score": 300.6
+    },
+    {
+      "deviceType": "HIP",
+      "deviceName": "AMD Radeon(TM) Graphics",
+      "sampleSize": 180,
+      "score": 62.3
+    },
+    {
+      "deviceType": "METAL",
+      "deviceName": "Apple M1 Max (GPU - 32 cores)",
+      "sampleSize": 50,
+      "score": 955.5
+    },
+    {
+      "deviceType": "METAL",
+      "deviceName": "Apple M1 Pro (GPU - 16 cores)",
+      "sampleSize": 44,
+      "score": 483.4
+    },
+    {
+      "deviceType": "METAL",
+      "deviceName": "Apple M3 Max (GPU - 40 cores)",
+      "sampleSize": 41,
+      "score": 4263.1
+    },
+    {
+      "deviceType": "METAL",
+      "deviceName": "Apple M3 Pro (GPU - 18 cores)",
+      "sampleSize": 30,
+      "score": 1756.4
+    },
+    {
+      "deviceType": "METAL",
+      "deviceName": "Apple M4 (GPU - 10 cores)",
+      "sampleSize": 176,
+      "score": 1080.6
+    },
+    {
+      "deviceType": "METAL",
+      "deviceName": "Apple M4 (GPU - 8 cores)",
+      "sampleSize": 51,
+      "score": 1060.1
+    },
+    {
+      "deviceType": "METAL",
+      "deviceName": "Apple M4 Max (GPU - 32 cores)",
+      "sampleSize": 67,
+      "score": 4452.3
+    },
+    {
+      "deviceType": "METAL",
+      "deviceName": "Apple M4 Max (GPU - 40 cores)",
+      "sampleSize": 124,
+      "score": 5266.9
+    },
+    {
+      "deviceType": "METAL",
+      "deviceName": "Apple M4 Pro (GPU - 16 cores)",
+      "sampleSize": 72,
+      "score": 2373.0
+    },
+    {
+      "deviceType": "METAL",
+      "deviceName": "Apple M4 Pro (GPU - 20 cores)",
+      "sampleSize": 124,
+      "score": 2569.1
+    },
+    {
+      "deviceType": "METAL",
+      "deviceName": "Apple M5 (GPU - 10 cores)",
+      "sampleSize": 33,
+      "score": 1734.2
+    },
+    {
+      "deviceType": "ONEAPI",
+      "deviceName": "Intel(R) Arc(TM) A750 Graphics",
+      "sampleSize": 72,
+      "score": 2226.4
+    },
+    {
+      "deviceType": "ONEAPI",
+      "deviceName": "Intel(R) Arc(TM) A770 Graphics",
+      "sampleSize": 55,
+      "score": 2448.2
+    },
+    {
+      "deviceType": "ONEAPI",
+      "deviceName": "Intel(R) Arc(TM) B580 Graphics",
+      "sampleSize": 124,
+      "score": 2373.1
+    },
+    {
+      "deviceType": "ONEAPI",
+      "deviceName": "Intel(R) Arc(TM) Graphics",
+      "sampleSize": 50,
+      "score": 513.7
+    },
+    {
+      "deviceType": "ONEAPI",
+      "deviceName": "Intel(R) Graphics",
+      "sampleSize": 63,
+      "score": 337.6
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce GTX 1050",
+      "sampleSize": 36,
+      "score": 172.8
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce GTX 1050 Ti",
+      "sampleSize": 75,
+      "score": 209.2
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce GTX 1060 3GB",
+      "sampleSize": 31,
+      "score": 276.3
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce GTX 1060 6GB",
+      "sampleSize": 62,
+      "score": 360.2
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce GTX 1070",
+      "sampleSize": 78,
+      "score": 520.6
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce GTX 1080",
+      "sampleSize": 81,
+      "score": 584.9
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce GTX 1080 Ti",
+      "sampleSize": 63,
+      "score": 821.3
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce GTX 1650",
+      "sampleSize": 147,
+      "score": 424.0
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce GTX 1650 Ti",
+      "sampleSize": 31,
+      "score": 466.2
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce GTX 1660 SUPER",
+      "sampleSize": 112,
+      "score": 748.0
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce GTX 1660 Ti",
+      "sampleSize": 62,
+      "score": 743.0
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 2050",
+      "sampleSize": 39,
+      "score": 744.3
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 2060",
+      "sampleSize": 170,
+      "score": 1562.4
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 2060 SUPER",
+      "sampleSize": 111,
+      "score": 2062.9
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 2070",
+      "sampleSize": 67,
+      "score": 2106.6
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 2070 SUPER",
+      "sampleSize": 105,
+      "score": 2225.0
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 2080",
+      "sampleSize": 41,
+      "score": 2279.5
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 2080 SUPER",
+      "sampleSize": 40,
+      "score": 2292.6
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 2080 Ti",
+      "sampleSize": 137,
+      "score": 2839.5
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 3050",
+      "sampleSize": 145,
+      "score": 1344.7
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "sampleSize": 176,
+      "score": 1035.7
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 3050 Laptop GPU",
+      "sampleSize": 199,
+      "score": 1143.6
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+      "sampleSize": 104,
+      "score": 1266.7
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 3060",
+      "sampleSize": 634,
+      "score": 2155.1
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "sampleSize": 175,
+      "score": 2136.3
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 3060 Ti",
+      "sampleSize": 232,
+      "score": 2764.5
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 3070",
+      "sampleSize": 312,
+      "score": 3190.1
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 3070 Laptop GPU",
+      "sampleSize": 124,
+      "score": 2704.2
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 3070 Ti",
+      "sampleSize": 118,
+      "score": 3494.4
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 3070 Ti Laptop GPU",
+      "sampleSize": 90,
+      "score": 2829.8
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 3080",
+      "sampleSize": 579,
+      "score": 4529.2
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 3080 Laptop GPU",
+      "sampleSize": 53,
+      "score": 2857.5
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 3080 Ti",
+      "sampleSize": 209,
+      "score": 5323.1
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 3080 Ti Laptop GPU",
+      "sampleSize": 30,
+      "score": 2879.5
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 3090",
+      "sampleSize": 630,
+      "score": 5412.2
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 3090 Ti",
+      "sampleSize": 139,
+      "score": 5552.8
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 4050 Laptop GPU",
+      "sampleSize": 404,
+      "score": 2583.5
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 4060",
+      "sampleSize": 439,
+      "score": 3181.9
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "sampleSize": 579,
+      "score": 3275.9
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 4060 Ti",
+      "sampleSize": 332,
+      "score": 3940.8
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 4070",
+      "sampleSize": 262,
+      "score": 5219.0
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "sampleSize": 227,
+      "score": 3558.1
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 4070 SUPER",
+      "sampleSize": 470,
+      "score": 6251.1
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 4070 Ti",
+      "sampleSize": 156,
+      "score": 6369.3
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 4070 Ti SUPER",
+      "sampleSize": 253,
+      "score": 7116.1
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 4080",
+      "sampleSize": 219,
+      "score": 8388.1
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 4080 Laptop GPU",
+      "sampleSize": 87,
+      "score": 5430.5
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 4080 SUPER",
+      "sampleSize": 239,
+      "score": 8419.2
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 4090",
+      "sampleSize": 527,
+      "score": 11061.5
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 4090 Laptop GPU",
+      "sampleSize": 73,
+      "score": 6918.9
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 5050",
+      "sampleSize": 60,
+      "score": 2863.1
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 5050 Laptop GPU",
+      "sampleSize": 145,
+      "score": 2963.4
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 5060",
+      "sampleSize": 373,
+      "score": 3680.1
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 5060 Laptop GPU",
+      "sampleSize": 303,
+      "score": 3494.6
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 5060 Ti",
+      "sampleSize": 655,
+      "score": 4309.3
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 5070",
+      "sampleSize": 914,
+      "score": 6173.5
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 5070 Laptop GPU",
+      "sampleSize": 234,
+      "score": 4020.8
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 5070 Ti",
+      "sampleSize": 1416,
+      "score": 7589.0
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+      "sampleSize": 219,
+      "score": 4975.8
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 5080",
+      "sampleSize": 1448,
+      "score": 9140.0
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 5080 Laptop GPU",
+      "sampleSize": 250,
+      "score": 6517.4
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 5090",
+      "sampleSize": 1556,
+      "score": 14966.1
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA GeForce RTX 5090 Laptop GPU",
+      "sampleSize": 156,
+      "score": 7880.1
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA RTX A2000 12GB",
+      "sampleSize": 34,
+      "score": 1751.2
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA RTX A4000",
+      "sampleSize": 45,
+      "score": 2959.9
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA RTX PRO 4000 Blackwell",
+      "sampleSize": 40,
+      "score": 6255.7
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+      "sampleSize": 33,
+      "score": 14960.0
+    },
+    {
+      "deviceType": "OPTIX",
+      "deviceName": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+      "sampleSize": 205,
+      "score": 16737.1
+    }
+  ]
+}

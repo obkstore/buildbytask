@@ -1,0 +1,13 @@
+{
+  "guideId": "programming-development-pc",
+  "checkedDate": "2026-12-22",
+  "status": "complete",
+  "reusePolicy": "Only CC0 or public-domain commercial-use sources may provide reusable data. The guide text is original and uses official documentation for technical verification.",
+  "dataUsed": [],
+  "verificationOnly": [
+    {"name": "Docker Desktop installation", "url": "https://docs.docker.com/desktop/setup/install/windows-install/"},
+    {"name": "Microsoft WSL installation", "url": "https://learn.microsoft.com/en-us/windows/wsl/install"},
+    {"name": "Visual Studio Code requirements", "url": "https://code.visualstudio.com/docs/supporting/requirements"}
+  ],
+  "relatedGuides": ["choosing-pc-parts", "student-pc-guide", "planning-pc-upgrades"]
+}

@@ -1,0 +1,9 @@
+node_modules/
+.next/
+out/
+.env*
+!.env.example
+*.log
+**/PRIVATE_provenance.json
+data/raw/
+

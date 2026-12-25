@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="title desc">
+  <title id="title">Display and frame-time illustration</title><desc id="desc">A warm dark monitor illustration with a performance chart.</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#121722"/><stop offset="1" stop-color="#292033"/></linearGradient><linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#263c50"/><stop offset="1" stop-color="#151c2a"/></linearGradient></defs>
+  <rect width="900" height="600" rx="30" fill="url(#bg)"/><circle cx="710" cy="125" r="120" fill="#ffb971" opacity=".12"/>
+  <rect x="120" y="90" width="660" height="330" rx="22" fill="#202a37" stroke="#f4e4d0" stroke-opacity=".7" stroke-width="4"/><rect x="150" y="120" width="600" height="270" rx="12" fill="url(#screen)"/>
+  <path d="M190 340h510M190 285h510M190 230h510M190 175h510" stroke="#ffffff" stroke-opacity=".1"/><path d="M190 333l85-46 76 21 80-93 75 51 92-84" fill="none" stroke="#ffbe73" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="431" cy="215" r="8" fill="#f4e4d0"/><circle cx="506" cy="266" r="8" fill="#f4e4d0"/>
+  <path d="M395 421v54M505 421v54M330 502h240" stroke="#f4e4d0" stroke-opacity=".75" stroke-width="12" stroke-linecap="round"/><text x="76" y="552" fill="#f4e4d0" font-family="Arial, sans-serif" font-size="28" letter-spacing="5">DISPLAY • FRAME TIME • FOCUS</text>
+</svg>

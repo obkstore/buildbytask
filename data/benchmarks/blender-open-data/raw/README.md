@@ -1,0 +1,1 @@
+The immutable raw archive is retained at `data/raw/blender_open_data/opendata-latest.zip` and is covered by the checksum manifest at the repository root. This directory documents the source location without duplicating the 100 MB archive. Run `python scripts/prepare-blender.py` to reproduce the normalized Blender scores.

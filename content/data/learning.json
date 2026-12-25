@@ -1,0 +1,126 @@
+{
+  "sample": true,
+  "weekly": 0,
+  "questions": [
+    [
+      "Should I buy the case first?",
+      "Start with the space on your desk and the parts that must fit. Tape out the case footprint, including room behind it for cables, before you commit."
+    ],
+    [
+      "Can I keep my old monitor?",
+      "Check the inputs on the back against the outputs on your planned PC. Try the cable at your usual resolution before budgeting for a replacement."
+    ],
+    [
+      "How can I plan for a larger project next term?",
+      "List the files you need to keep locally, then check for an unused drive slot and an accessible way to reach it."
+    ]
+  ],
+  "pages": [
+    {
+      "slug": "memory",
+      "title": "How much memory should I plan for?",
+      "answer": "Start with the recommended memory for your main app and leave room for the other tools you keep open. If you have a computer already, check memory use during a typical busy session.",
+      "detail": "Open a project, your usual browser tabs and any virtual machines together. Note the busiest moment, then check whether the proposed motherboard has room to add memory later.",
+      "buildId": "it-vm-lab-reference",
+      "sourceUrl": null,
+      "lastVerified": null,
+      "status": "needs-source"
+    },
+    {
+      "slug": "power",
+      "title": "What does the power supply do?",
+      "answer": "The power supply converts wall power into the DC power your PC uses. It feeds the motherboard, graphics card and other components through specific connectors.",
+      "detail": "Check the power guidance for your chosen graphics card, the case dimensions and the plugs your parts need. Keep modular cables with their original supply unless the manufacturer confirms compatibility.",
+      "buildId": "gaming-rtx4070-reference",
+      "sourceUrl": null,
+      "lastVerified": null,
+      "status": "needs-source"
+    },
+    {
+      "slug": "storage",
+      "title": "Do I need an SSD for school?",
+      "answer": "Check the storage requirements of your course software first. For a new study PC, plan for an SSD as the main drive and consider a second drive only when you know what needs storing.",
+      "detail": "Separate current projects from archived lectures and photos. Leave room for updates and keep an independent backup of work you cannot replace.",
+      "buildId": "study-build",
+      "sourceUrl": null,
+      "lastVerified": null,
+      "status": "needs-source"
+    },
+    {
+      "slug": "compatibility",
+      "title": "How do I check that my parts fit together?",
+      "answer": "Start with the exact motherboard model and its processor support list. Match the required firmware and memory type, then check the physical space and power connectors.",
+      "detail": "Compare cooler height and graphics card length with the case limits after fans are installed. Check which display output you will use before buying cables.",
+      "buildId": "first-build",
+      "sourceUrl": null,
+      "lastVerified": null,
+      "status": "needs-source"
+    },
+    {
+      "slug": "appearance",
+      "title": "Make it look good on a budget",
+      "answer": "Choose one finish for the case and repeat it in a small detail on your desk. Try changing the layout before buying decorative parts.",
+      "detail": "Bundle excess cable behind the tray, leave slack at connectors and keep vents clear. If the tower sits below the desk, a plain side panel may be all you need.",
+      "buildId": "creative-editing-reference",
+      "sourceUrl": null,
+      "lastVerified": null,
+      "status": "needs-source"
+    },
+    {
+      "slug": "used-parts",
+      "title": "Buying used parts safely",
+      "answer": "Start with parts you can inspect and test before the return window closes. A bare case is usually easier to assess than a power supply with an unknown history.",
+      "detail": "Treat a missing test or unclear return policy as a reason to pause. Keep the listing, messages and proof of purchase until you have checked the part.",
+      "buildId": "everyday-vega-reference",
+      "checks": [
+        "Inspect mounting points, ports, pins and fan blades for damage or corrosion. Ask for photos of the exact item and model label.",
+        "Ask about repairs, prior use, missing accessories and why the seller is replacing it. Request a demonstration under normal use.",
+        "Cases and passive coolers are easier to inspect. Check brackets and screws. For memory, ask for a memory test and for graphics cards, watch for visual glitches or fan noise.",
+        "For storage, ask for a drive health report and plan backups. Avoid a power supply with untraceable cables or signs of damage.",
+        "Get the return deadline, fault coverage and shipping costs in writing. Check whether any remaining warranty transfers to you."
+      ],
+      "sourceUrl": null,
+      "lastVerified": null,
+      "status": "needs-source"
+    }
+  ],
+  "mistakes": {
+    "gaming": [
+      "Choosing a GPU without checking the screen",
+      "A result at a different resolution can give a misleading picture of your game.",
+      "Write down your monitor resolution and compare the same preset on a matching test build."
+    ],
+    "it-programming": [
+      "Counting only the host operating system",
+      "A lab may also need memory for guests and space for snapshots.",
+      "Sketch a busy lab session and add up the guests you actually run together."
+    ],
+    "engineering": [
+      "Assuming any graphics card suits a CAD course",
+      "A department may support only certain drivers or cards.",
+      "Check the software version and its certification list before ordering."
+    ],
+    "creative": [
+      "Leaving the display out of the editing plan",
+      "A finished export can look different on the screen used for approval.",
+      "Reserve room for a suitable display and compare a familiar project on it."
+    ],
+    "everyday-student": [
+      "Planning only for the tower",
+      "A missing webcam, adapter or keyboard can push the setup beyond your budget.",
+      "Pack a mock study kit and list the accessories you already own."
+    ]
+  },
+  "guideBuilds": {
+    "gaming-ram": "gaming-rtx4070-reference",
+    "budget-gpus": "gaming-rx6600-reference",
+    "student-storage": "study-build",
+    "first-build": "first-build",
+    "study-build": "study-build",
+    "programming-monitors": "it-vm-lab-reference",
+    "memory-capacity": "it-large-lab-reference",
+    "assembly-guide": "first-build",
+    "keyboard-mouse": "study-build",
+    "ryzen-comparison": "engineering-coursework-reference"
+  }
+}

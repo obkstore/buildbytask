@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "checkedDate": "2026-12-24",
+  "description": "Classification of every gaming benchmark workload name found in the current source records. Unknown names remain hidden from the Games tab.",
+  "workloads": [
+    {
+      "sourceName": "Cyberpunk 2077 (built-in benchmark)",
+      "displayName": "Cyberpunk 2077",
+      "type": "game",
+      "description": "FPS shows how smoothly Cyberpunk 2077 rendered in its built-in benchmark at the listed settings.",
+      "source": {"file": "data/raw/open-gpu-benchmarks/official.json", "field": "game_type", "value": "game", "url": "https://opengpubenchmarks.com/api/v1/official.json"}
+    },
+    {
+      "sourceName": "OpenBenchmarker Neon Flythrough",
+      "displayName": "OpenBenchmarker Neon Flythrough",
+      "type": "synthetic",
+      "description": "This is a synthetic browser graphics workload. Its FPS measures the test scene and rendering path, not a game.",
+      "source": {"file": "data/raw/open-gpu-benchmarks/official.json", "field": "game_type", "value": "synthetic", "url": "https://opengpubenchmarks.com/api/v1/official.json"}
+    },
+    {
+      "sourceName": "Black Myth: Wukong Benchmark Tool",
+      "displayName": "Black Myth: Wukong",
+      "type": "game",
+      "description": "FPS shows how smoothly Black Myth: Wukong rendered in the recorded benchmark tool at the listed settings.",
+      "source": {"file": "data/raw/open-gpu-benchmarks/official.json", "field": "game_type", "value": "game", "url": "https://opengpubenchmarks.com/api/v1/official.json"}
+    },
+    {
+      "sourceName": "Helldivers 2",
+      "displayName": "Helldivers 2",
+      "type": "game",
+      "description": "FPS shows how smoothly Helldivers 2 rendered on the recorded test bench at the listed settings.",
+      "source": {"file": "data/raw/open-gpu-benchmarks/official.json", "field": "game_type", "value": "game", "url": "https://opengpubenchmarks.com/api/v1/official.json"}
+    },
+    {
+      "sourceName": "Fortnite",
+      "displayName": "Fortnite",
+      "type": "game",
+      "description": "FPS shows the source model's expected Fortnite frame rate for the listed GPU and settings.",
+      "source": {"file": "data/raw/pc-game-fps-games.csv", "field": "dataset row and Steam App ID", "value": "game requirements/model estimate record", "url": "https://github.com/emilioagustin83/pc-game-fps-dataset"}
+    },
+    {
+      "sourceName": "Grand Theft Auto V",
+      "displayName": "Grand Theft Auto V",
+      "type": "game",
+      "description": "FPS shows the source model's expected Grand Theft Auto V frame rate for the listed GPU and settings.",
+      "source": {"file": "data/raw/pc-game-fps-games.csv", "field": "dataset row and Steam App ID", "value": "game requirements/model estimate record", "url": "https://github.com/emilioagustin83/pc-game-fps-dataset"}
+    },
+    {
+      "sourceName": "Valorant",
+      "displayName": "Valorant",
+      "type": "game",
+      "description": "FPS shows the source model's expected Valorant frame rate for the listed GPU and settings.",
+      "source": {"file": "data/raw/pc-game-fps-games.csv", "field": "dataset row and Steam App ID", "value": "game requirements/model estimate record", "url": "https://github.com/emilioagustin83/pc-game-fps-dataset"}
+    },
+    {
+      "sourceName": "Apex Legends",
+      "displayName": "Apex Legends",
+      "type": "game",
+      "description": "FPS shows the source model's expected Apex Legends frame rate for the listed GPU and settings.",
+      "source": {"file": "data/raw/pc-game-fps-games.csv", "field": "dataset row and Steam App ID", "value": "game requirements/model estimate record", "url": "https://github.com/emilioagustin83/pc-game-fps-dataset"}
+    },
+    {
+      "sourceName": "Call of Duty: Warzone",
+      "displayName": "Call of Duty: Warzone",
+      "type": "game",
+      "description": "FPS shows the source model's expected Call of Duty: Warzone frame rate for the listed GPU and settings.",
+      "source": {"file": "data/raw/pc-game-fps-games.csv", "field": "dataset row and Steam App ID", "value": "game requirements/model estimate record", "url": "https://github.com/emilioagustin83/pc-game-fps-dataset"}
+    }
+  ]
+}

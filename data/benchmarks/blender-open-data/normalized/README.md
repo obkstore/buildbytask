@@ -1,0 +1,1 @@
+Normalized public outputs are generated from the CC0 Blender Open Data archive. The current generated source-group snapshot is `src/generated/blender_open_data_4_5_0.json`; the app renders it with pagination and preserves scene, backend, median render time and sample size.

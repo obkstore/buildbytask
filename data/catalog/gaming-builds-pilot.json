@@ -1,0 +1,98 @@
+[
+  {
+    "id": "gaming-pilot-entry",
+    "name": "Gaming pilot · Entry 1080p",
+    "categoryIds": ["gaming"],
+    "budgetTier": "Entry",
+    "targetUser": "Players who want a documented 1080p gaming starting point with an upgrade-friendly AM5 platform.",
+    "purpose": "A balanced 1080p gaming system using integrated AM5 platform parts and a dedicated Radeon graphics card.",
+    "parts": ["cpu-am5", "board-am5", "corsair-vengeance-32gb-ddr5-6000", "radeon-rx-7600-8-gb", "corsair-rm750e", "corsair-4000d-airflow", "deepcool-ak620", "ssd-large"],
+    "partReasons": {
+      "cpu-am5": "Six-core AM5 processor with DDR5 support and integrated graphics for troubleshooting.",
+      "board-am5": "MicroATX AM5 board with four DDR5 slots and B650 chipset support.",
+      "corsair-vengeance-32gb-ddr5-6000": "Matched DDR5 capacity for current games and background applications.",
+      "radeon-rx-7600-8-gb": "Dedicated GPU with a documented 550 W system recommendation for 1080p targeting.",
+      "corsair-rm750e": "750 W ATX supply gives headroom over the GPU recommendation.",
+      "corsair-4000d-airflow": "ATX case supports the microATX board and lists cooler clearance for the selected air cooler.",
+      "deepcool-ak620": "AM5-compatible air cooler with a listed height below the case limit.",
+      "ssd-large": "PCIe 4.0 NVMe storage with a documented M.2 2280 format."
+    },
+    "upgradePath": ["Add a larger GPU after checking its length and PSU recommendation.", "Add another matched memory kit only after checking the board manual and stability."],
+    "compatibilityEvidence": {"gpuLengthMm": 204, "gpuPowerConnector": "1 × 8-pin", "sourceUrl": "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7600.html", "note": "Reference-board dimensions and connector; confirm the exact board-partner SKU before ordering."},
+    "explanation": "This entry pilot keeps the platform facts visible. The AM5 processor, board and DDR5 kit share a memory generation, while the case accepts the board size and the selected cooler height. The graphics card calls for a 550 W system supply; the listed 750 W supply exceeds that recommendation. Use the benchmark page for measured game conditions instead of treating this build as a frame-rate promise.",
+    "tags": ["Gaming pilot", "1080p"],
+    "isSample": false
+  },
+  {
+    "id": "gaming-pilot-mid",
+    "name": "Gaming pilot · Mid 1440p",
+    "categoryIds": ["gaming"],
+    "budgetTier": "Mid",
+    "targetUser": "Players planning a 1440p gaming desktop with a strong CPU and room for storage and memory upgrades.",
+    "purpose": "A 1440p-oriented gaming system built around the Ryzen 7 7800X3D and RTX 4070.",
+    "parts": ["amd-ryzen-7-7800x3d", "msi-mag-b650-tomahawk-wifi", "kingston-fury-renegade-32gb-ddr5-6400", "nvidia-geforce-rtx-4070", "corsair-rm850x", "nzxt-h7-flow", "noctua-nh-d15", "samsung-990-pro-1tb"],
+    "partReasons": {
+      "amd-ryzen-7-7800x3d": "Eight-core AM5 processor with a documented 120 W default TDP.",
+      "msi-mag-b650-tomahawk-wifi": "ATX AM5 board with DDR5 slots and B650 chipset.",
+      "kingston-fury-renegade-32gb-ddr5-6400": "Matched DDR5 kit for the board's memory generation.",
+      "nvidia-geforce-rtx-4070": "Dedicated GPU with a documented 650 W system recommendation.",
+      "corsair-rm850x": "850 W ATX supply exceeds the GPU recommendation and leaves system headroom.",
+      "nzxt-h7-flow": "ATX case with 400 mm GPU clearance and 170 mm cooler clearance.",
+      "noctua-nh-d15": "AM5-compatible air cooler with a listed 165 mm height.",
+      "samsung-990-pro-1tb": "PCIe 4.0 x4 M.2 2280 system drive."
+    },
+    "upgradePath": ["Move to a higher-capacity matched memory kit if the workload needs it.", "Check the exact GPU dimensions before changing to a larger board-partner card."],
+    "compatibilityEvidence": {"gpuLengthMm": 244, "gpuPowerConnector": "1 × 16-pin", "sourceUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4070-family/", "note": "Reference-board dimensions and connector; confirm the exact board-partner SKU before ordering."},
+    "explanation": "The mid pilot uses matching AM5 and DDR5 parts. The ATX board fits the H7 Flow case, and the NH-D15 height is below the listed case limit. The RTX 4070's 650 W recommendation is covered by the 850 W supply. Actual game results still depend on resolution, preset, driver and upscaling settings.",
+    "tags": ["Gaming pilot", "1440p"],
+    "isSample": false
+  },
+  {
+    "id": "gaming-pilot-high",
+    "name": "Gaming pilot · High 1440p",
+    "categoryIds": ["gaming"],
+    "budgetTier": "High",
+    "targetUser": "Players who want a high-end 1440p gaming platform with a current AM5 board and strong GPU headroom.",
+    "purpose": "A high-tier gaming system pairing the Ryzen 7 9800X3D with an RTX 4080-class graphics card.",
+    "parts": ["amd-ryzen-7-9800x3d", "msi-mag-x670e-tomahawk-wifi", "kingston-fury-renegade-32gb-ddr5-6400", "nvidia-geforce-rtx-4080", "seasonic-focus-gx-850", "lian-li-lancool-iii", "noctua-nh-d15-g2", "wd-black-sn850x-1tb"],
+    "partReasons": {
+      "amd-ryzen-7-9800x3d": "Eight-core AM5 processor with a documented 120 W default TDP.",
+      "msi-mag-x670e-tomahawk-wifi": "ATX AM5 board with four DDR5 slots and X670E chipset.",
+      "kingston-fury-renegade-32gb-ddr5-6400": "Matched DDR5 memory kit for the board's memory generation.",
+      "nvidia-geforce-rtx-4080": "Dedicated GPU with a documented 750 W system recommendation.",
+      "seasonic-focus-gx-850": "850 W ATX supply covers the GPU recommendation.",
+      "lian-li-lancool-iii": "E-ATX/ATX-compatible case with 435 mm GPU clearance and 170 mm cooler clearance.",
+      "noctua-nh-d15-g2": "AM5-compatible cooler with a documented 168 mm height.",
+      "wd-black-sn850x-1tb": "PCIe 4.0 x4 M.2 2280 storage for the operating system and games."
+    },
+    "upgradePath": ["Add capacity through another compatible NVMe drive after checking the board slot layout.", "Use a higher-capacity matched RAM kit when the workload requires it."],
+    "compatibilityEvidence": {"gpuLengthMm": 304, "gpuPowerConnector": "1 × 16-pin", "sourceUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4080-4080-super/", "note": "Reference-board dimensions and connector; confirm the exact board-partner SKU before ordering."},
+    "explanation": "The high pilot keeps the CPU, board and memory on AM5 and DDR5. The X670E ATX board fits the Lancool III, and the cooler height is within the case's listed clearance. The RTX 4080 recommendation is covered by the 850 W supply. Treat benchmark numbers as condition-specific measurements, not universal performance guarantees.",
+    "tags": ["Gaming pilot", "High"],
+    "isSample": false
+  },
+  {
+    "id": "gaming-pilot-extreme",
+    "name": "Gaming pilot · Extreme 4K",
+    "categoryIds": ["gaming"],
+    "budgetTier": "Extreme",
+    "targetUser": "Players planning a top-tier gaming system for high-resolution workloads and demanding settings.",
+    "purpose": "An extreme pilot using a 16-core AM5 processor, X670E board and RTX 4090 reference GPU.",
+    "parts": ["amd-ryzen-9-7950x3d", "asus-rog-crosshair-x670e-hero", "kingston-fury-renegade-32gb-ddr5-6400", "benchmark-gpu-nvidia-geforce-rtx-4090", "msi-mpg-a1000g-pcie5", "fractal-design-torrent", "noctua-nh-d15-g2", "teamgroup-mp44-8-tb-nvme"],
+    "partReasons": {
+      "amd-ryzen-9-7950x3d": "Sixteen-core AM5 processor with a documented 120 W default TDP.",
+      "asus-rog-crosshair-x670e-hero": "ATX AM5 board with four DDR5 slots and X670E chipset.",
+      "kingston-fury-renegade-32gb-ddr5-6400": "Matched DDR5 memory kit for the board's memory generation.",
+      "benchmark-gpu-nvidia-geforce-rtx-4090": "Reference GPU record with a documented 850 W system recommendation.",
+      "msi-mpg-a1000g-pcie5": "1000 W ATX supply exceeds the GPU recommendation and lists a 16-pin GPU connector.",
+      "fractal-design-torrent": "E-ATX-capable case with documented GPU and cooler clearances.",
+      "noctua-nh-d15-g2": "AM5-compatible air cooler with a listed height below the Torrent's clearance.",
+      "teamgroup-mp44-8-tb-nvme": "Large PCIe 4.0 x4 M.2 2280 storage record for a multi-game library."
+    },
+    "upgradePath": ["Use a higher-capacity matched memory kit only after checking the board QVL and stability.", "Confirm the exact board-partner GPU dimensions and connector routing before installation."],
+    "compatibilityEvidence": {"gpuLengthMm": 304, "gpuPowerConnector": "1 × 16-pin", "sourceUrl": "https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/", "note": "Reference-board dimensions and connector; confirm the exact board-partner SKU before ordering."},
+    "explanation": "The extreme pilot uses matching AM5 and DDR5 parts. The X670E ATX board fits the Torrent, and the NH-D15 G2 height is within the case's documented cooler clearance. The RTX 4090 reference recommends an 850 W system supply; the 1000 W ATX 3.1 supply exceeds that and lists a 16-pin connector. This remains a planning configuration, not a performance guarantee.",
+    "tags": ["Gaming pilot", "4K"],
+    "isSample": false
+  }
+]

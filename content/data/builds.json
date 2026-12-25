@@ -1,0 +1,224 @@
+[
+  {
+    "id": "study-build",
+    "name": "Plan a $400 study PC",
+    "categoryIds": [
+      "it-programming",
+      "engineering",
+      "creative",
+      "everyday-student"
+    ],
+    "budgetTier": "Entry",
+    "targetUser": "Build around an AM4 bundle or compare a refurbished desktop when an entire tower has to fit a smaller budget.",
+    "explanation": "\nFor a $400 tower target, price a complete refurbished office desktop alongside a parts list built around the Ryzen 5 5600G. Reusing a compatible board or case can favor the custom build. A complete refurbished system can be the better buy if it includes memory, storage and the operating-system license you need.\n\n| Choice | Best starting point | Check before paying |\n| --- | --- | --- |\n| Assemble a basic AM4 tower | You already own usable parts | Add every missing item and shipping to the cart. |\n| Buy a refurbished office tower | You need a complete computer soon | Verify the exact CPU, operating-system support, warranty and included Wi-Fi. |\n| Reuse an existing desktop | Its processor handles coursework | Check whether an SSD or memory upgrade addresses the slowdown. |\n\n## A build to price\n\nPair a boxed Ryzen 5 5600G with a compatible B550 microATX motherboard, a matched 2 × 8 GB DDR4 desktop kit and a 500 GB or larger SSD. Add a ventilated case, matching power supply and operating system. The CPU has integrated graphics, so a display connects to a supported motherboard output. Confirm the retail package includes its cooler, especially when comparing used and tray listings. [AMD Ryzen 5 5600G specifications](https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-5-5600g.html)\n\n::amazon[AMD Ryzen 5 5600G](https://www.amazon.com/dp/B092L9GF5N)\n\nThe MSI B550M PRO-VDH WIFI is an example with desktop DDR4 slots and onboard Wi-Fi. Check the CPU support list and the BIOS supplied with the exact unit. An older board can require a firmware update before it recognizes a newer processor. If you reuse parts from a small office PC, check for proprietary power connectors and case mounts. [MSI B550M PRO-VDH WIFI specifications](https://www.msi.com/Motherboard/B550M-PRO-VDH-WIFI/Specification)\n\n::amazon[MSI B550M PRO-VDH WIFI](https://www.amazon.com/s?k=MSI+B550M+PRO-VDH+WIFI)\n\n## Put the two options on equal terms\n\nWrite down your final delivered price for each system with the same memory capacity and enough storage. Count missing accessories and a license, then note what each warranty actually covers. If either cart exceeds your ceiling, remove optional lighting or reuse a display first. Keep a documented, suitable power supply in the plan.\n\n## Frequently asked questions\n\n### Will this handle engineering coursework?\n\nRead the department's required software and graphics specifications. A first-year programming course and a GPU-heavy CAD module may require very different machines.\n\n### Can I move the DDR4 kit into an AM5 build later?\n\nAM5 desktop boards use DDR5. An AM4 build makes most sense when its current bundle price or the parts you already own justify buying into that platform.\n",
+    "parts": [
+      "cpu-am4",
+      "board-am4",
+      "ram-ddr4",
+      "ssd-small",
+      "psu",
+      "case"
+    ],
+    "tags": [
+      "Original build"
+    ],
+    "isSample": false
+  },
+  {
+    "id": "first-build",
+    "name": "Your first $600 PC build",
+    "categoryIds": [
+      "gaming",
+      "it-programming",
+      "engineering",
+      "creative",
+      "everyday-student"
+    ],
+    "budgetTier": "Balanced",
+    "targetUser": "A parts plan for a student desktop with integrated graphics and room for a graphics card later.",
+    "explanation": "\nA $600 tower budget goes further when one chip handles both schoolwork and the display. Start with a boxed Ryzen 5 8600G, a compatible AM5 motherboard, two memory modules and one SSD. This is a shopping target. Check the complete cart with tax and shipping before ordering anything.\n\n## What goes in the tower?\n\n| Part | Starting point | What to check |\n| --- | --- | --- |\n| Processor and cooler | Boxed Ryzen 5 8600G | Look for the retail box with the Wraith Stealth cooler. |\n| Motherboard | MSI PRO B650M-A WIFI | Ask which BIOS version ships and check its CPU support list. |\n| Memory | 2 × 8 GB desktop DDR5 | Pick one matched kit approved for the board. |\n| Storage | 1 TB Kingston NV3, 2280 version | Use an M.2 slot that supports PCIe NVMe and an 80 mm drive. |\n| Power supply | Corsair CX550, 550 W ATX | Check the connector and wattage requirements of any planned graphics card. |\n| Case | Ventilated microATX tower | Allow space for the ATX power supply, cooler and front fans. |\n\n## Start with the processor\n\nThe 8600G combines six CPU cores and Radeon 760M graphics. You can connect your monitor to the motherboard and get straight to lectures, coding and lighter games. Its graphics share system memory. For a particular game, compare published results for that title at your monitor resolution before deciding whether to skip a dedicated GPU. [AMD processor specifications](https://www.amd.com/en/products/processors/desktops/ryzen/8000-series/amd-ryzen-5-8600g.html)\n\n::amazon[Boxed AMD Ryzen 5 8600G](https://www.amazon.com/s?k=AMD+Ryzen+5+8600G+100-100001237BOX)\n\n## Pay for connections you will use\n\nThe MSI board is a concrete starting point for a dorm room where Wi-Fi matters. A cheaper board can work if it has the right display output, supports your CPU with its installed BIOS and provides the network connection you need. Verify the full model name, including the Wi-Fi suffix, before comparing prices. [MSI board specifications](https://www.msi.com/Motherboard/PRO-B650M-A-WIFI/Specification)\n\n::amazon[MSI PRO B650M-A WIFI](https://www.amazon.com/s?k=MSI+PRO+B650M-A+WIFI)\n\nThe 1 TB NV3 leaves room for coursework alongside a few larger applications. Kingston sells more than one physical size. The part number SNV3S/1000G identifies the 80 mm model in this list. [Kingston drive specifications](https://www.kingston.com/en/ssd/nv3-nvme-pcie-ssd?partnum=snv3s%2F1000g)\n\n::amazon[Kingston NV3 1 TB 2280](https://www.amazon.com/s?k=Kingston+SNV3S%2F1000G)\n\nThe CX550 fits an ordinary ATX power supply bay. Its fixed cables need space behind the motherboard tray. If you already know which graphics card you want to add, check that card maker's full-system power recommendation now. [Corsair CX550 specifications](https://www.corsair.com/us/en/p/psu/cp-9020277-na/cx-series-cx550-550-watt-80-plus-bronze-atx-power-supply-cp-9020277-na)\n\n::amazon[Corsair CX550](https://www.amazon.com/s?k=Corsair+CX550+CP-9020277-NA)\n\n## When the cart goes over $600\n\nSubtract your actual tax, shipping and any required operating-system license from the ceiling first. Price the tower as a single order across comparable sellers. A case with fans included can cost less overall than a cheaper bare case. Reusing a compatible monitor or an existing SSD can free up money without changing the platform. Recheck the list before placing the first order so all parts can arrive within their return windows.\n\n## Frequently asked questions\n\n### Does the budget include a monitor?\n\nThe target covers the tower. If $600 needs to buy everything, put the display, keyboard, mouse and software in your cart first and use the remaining amount as your tower budget.\n\n### What should I upgrade first?\n\nIdentify what slows you down. A game that falls short even at low settings may justify a graphics card. A full drive or memory pressure while using several apps points to a different upgrade.\n",
+    "parts": [
+      "cpu-am5",
+      "board-am5",
+      "ram-ddr5",
+      "ssd-large",
+      "psu",
+      "case"
+    ],
+    "tags": [
+      "Original build"
+    ],
+    "isSample": false
+  },
+  {
+    "id": "gaming-rx6600-reference",
+    "name": "1080p gaming reference · RX 6600",
+    "categoryIds": [
+      "gaming"
+    ],
+    "budgetTier": "1080p reference",
+    "targetUser": "Players checking lighter games and 1080p settings before choosing a GPU.",
+    "benchmarkBuildId": "build-6c32346d5bc2",
+    "benchmarkGpuId": "AMD Radeon RX 6600",
+    "explanation": "The RX 6600 reference pairs a dedicated gaming GPU with 48 GB of memory. Use the measured games below to judge the exact resolution and preset you intend to play.\n\n## Why this fits\n\nPrioritize the GPU, monitor resolution and the games you actually play. The Ryzen 9 7950X3D and premium AM5 board are test equipment; this is not an economical whole-PC shopping recommendation. A cheaper CPU would be a different build with different FPS.\n\n## Before using this plan\n\nChoose the display target first. Check the missing power supply and case, GPU clearance and cooler height before turning this reference into a parts order.\n\nThis is a benchmark reference configuration. Only reported components appear in the parts list. Any missing components are listed separately; workload suitability is an editorial assessment, not a new performance measurement.",
+    "parts": [],
+    "tags": [
+      "Benchmark reference"
+    ],
+    "isSample": false,
+    "workloadNotes": {
+      "fit": "Prioritize the GPU, monitor resolution and the games you actually play. The Ryzen 9 7950X3D and premium AM5 board are test equipment; this is not an economical whole-PC shopping recommendation. A cheaper CPU would be a different build with different FPS.",
+      "priorities": "Choose the display target first. Check the missing power supply and case, GPU clearance and cooler height before turning this reference into a parts order.",
+      "sourceUrl": null
+    }
+  },
+  {
+    "id": "gaming-rtx4070-reference",
+    "name": "1440p gaming reference · RTX 4070",
+    "categoryIds": [
+      "gaming"
+    ],
+    "budgetTier": "1440p reference",
+    "targetUser": "Players exploring higher-resolution gaming with a dedicated GPU.",
+    "benchmarkBuildId": "build-944d80694e25",
+    "benchmarkGpuId": "Nvidia GeForce RTX 4070",
+    "explanation": "This reference combines an RTX 4070, Ryzen 7 9800X3D and 48 GB of RAM. Review individual game results and settings; the tier describes the intended display target, not a promise that every game reaches a fixed FPS.\n\n## Why this fits\n\nThe recorded 8 TB SSD and 1200 W power supply belong to the test system. Their inclusion is not a claim that this GPU needs that much storage or power. Keep the recorded parts when interpreting its FPS.\n\n## Before using this plan\n\nSet a GPU and monitor budget, then choose storage capacity around installed games. Replacing components creates an unmeasured configuration.\n\nThis is a benchmark reference configuration. Only reported components appear in the parts list. Any missing components are listed separately; workload suitability is an editorial assessment, not a new performance measurement.",
+    "parts": [],
+    "tags": [
+      "Benchmark reference"
+    ],
+    "isSample": false,
+    "workloadNotes": {
+      "fit": "The recorded 8 TB SSD and 1200 W power supply belong to the test system. Their inclusion is not a claim that this GPU needs that much storage or power. Keep the recorded parts when interpreting its FPS.",
+      "priorities": "Set a GPU and monitor budget, then choose storage capacity around installed games. Replacing components creates an unmeasured configuration.",
+      "sourceUrl": null
+    }
+  },
+  {
+    "id": "gaming-rtx4080-reference",
+    "name": "Demanding gaming reference · RTX 4080",
+    "categoryIds": [
+      "gaming"
+    ],
+    "budgetTier": "High-end reference",
+    "targetUser": "Players checking demanding games, higher resolutions and graphics settings.",
+    "benchmarkBuildId": "build-c78cddc2d5c5",
+    "benchmarkGpuId": "Nvidia GeForce RTX 4080",
+    "explanation": "The RTX 4080 reference uses a Ryzen 9 7950X3D and 32 GB of RAM. It is a starting point for investigating demanding gaming workloads using published measurements from this exact test build.\n\n## Why this fits\n\nHigher resolutions, ray tracing and upscaling can change the result substantially. Read the settings beside each number. The premium processor and motherboard also make this an expensive reference system.\n\n## Before using this plan\n\nConfirm the GPU power connectors, case clearance and full-system cooling before buying. The source does not report the PSU or case.\n\nThis is a benchmark reference configuration. Only reported components appear in the parts list. Any missing components are listed separately; workload suitability is an editorial assessment, not a new performance measurement.",
+    "parts": [],
+    "tags": [
+      "Benchmark reference"
+    ],
+    "isSample": false,
+    "workloadNotes": {
+      "fit": "Higher resolutions, ray tracing and upscaling can change the result substantially. Read the settings beside each number. The premium processor and motherboard also make this an expensive reference system.",
+      "priorities": "Confirm the GPU power connectors, case clearance and full-system cooling before buying. The source does not report the PSU or case.",
+      "sourceUrl": null
+    }
+  },
+  {
+    "id": "it-vm-lab-reference",
+    "name": "Development and VM lab · 32 GB reference",
+    "categoryIds": [
+      "it-programming"
+    ],
+    "budgetTier": "Development reference",
+    "targetUser": "Students running an IDE, containers and small networking or virtual-machine labs.",
+    "benchmarkBuildId": "build-1203e10933e1",
+    "explanation": "This 32 GB reference gives development tools and a small VM lab a practical memory starting point. The recorded NVMe storage is useful for project files and VM images, but its capacity is not specified.\n\n## Why this fits\n\nRAM allocation and storage capacity matter more here than gaming FPS. Reserve memory for the host and budget memory separately for every active VM. The RTX 3060 is optional for ordinary coding; it matters only if the course needs GPU work.\n\n## Before using this plan\n\nVerify firmware virtualization settings, the host OS and free SSD space. This is a workload assessment, not a measured VM or compilation benchmark.\n\nThis is a benchmark reference configuration. Only reported components appear in the parts list. Any missing components are listed separately; workload suitability is an editorial assessment, not a new performance measurement.\n\n[Official application requirements](https://docs.docker.com/desktop/setup/install/windows-install/)",
+    "parts": [],
+    "tags": [
+      "Benchmark reference"
+    ],
+    "isSample": false,
+    "workloadNotes": {
+      "fit": "RAM allocation and storage capacity matter more here than gaming FPS. Reserve memory for the host and budget memory separately for every active VM. The RTX 3060 is optional for ordinary coding; it matters only if the course needs GPU work.",
+      "priorities": "Verify firmware virtualization settings, the host OS and free SSD space. This is a workload assessment, not a measured VM or compilation benchmark.",
+      "sourceUrl": "https://docs.docker.com/desktop/setup/install/windows-install/"
+    }
+  },
+  {
+    "id": "it-large-lab-reference",
+    "name": "Concurrent lab workspace · 48 GB reference",
+    "categoryIds": [
+      "it-programming"
+    ],
+    "budgetTier": "Expanded lab reference",
+    "targetUser": "Students keeping multiple lab environments and large project repositories.",
+    "benchmarkBuildId": "build-944d80694e25",
+    "explanation": "The recorded 48 GB memory kit and 8 TB NVMe SSD offer more capacity for several lab environments and disk images. This is a capacity-oriented option for users whose smaller lab is already constrained.\n\n## Why this fits\n\nThe gaming-oriented CPU and RTX 4070 are not prerequisites for Docker or networking labs. The large SSD and 1200 W PSU are characteristics of this source rig, not minimum requirements. Plan VM allocations before paying for unused capacity.\n\n## Before using this plan\n\nCheck the course hypervisor, supported operating systems and virtualization settings. Container images and VM snapshots still need backups.\n\nThis is a benchmark reference configuration. Only reported components appear in the parts list. Any missing components are listed separately; workload suitability is an editorial assessment, not a new performance measurement.\n\n[Official application requirements](https://docs.docker.com/desktop/setup/install/windows-install/)",
+    "parts": [],
+    "tags": [
+      "Benchmark reference"
+    ],
+    "isSample": false,
+    "workloadNotes": {
+      "fit": "The gaming-oriented CPU and RTX 4070 are not prerequisites for Docker or networking labs. The large SSD and 1200 W PSU are characteristics of this source rig, not minimum requirements. Plan VM allocations before paying for unused capacity.",
+      "priorities": "Check the course hypervisor, supported operating systems and virtualization settings. Container images and VM snapshots still need backups.",
+      "sourceUrl": "https://docs.docker.com/desktop/setup/install/windows-install/"
+    }
+  },
+  {
+    "id": "engineering-coursework-reference",
+    "name": "Engineering coursework · 32 GB reference",
+    "categoryIds": [
+      "engineering"
+    ],
+    "budgetTier": "Coursework reference",
+    "targetUser": "Students working with MATLAB, numerical assignments and introductory CAD.",
+    "benchmarkBuildId": "build-1203e10933e1",
+    "explanation": "The recorded 32 GB RAM and i9-12900K platform provide a reference for engineering coursework where memory and CPU resources matter. GPU benchmarks alone do not establish simulation or CAD performance.\n\n## Why this fits\n\nThe appropriate configuration depends on model size, solver, licensing and software version. An RTX 3060 gaming card is not proof of certification for a professional CAD package. Check your department requirements before using this as a purchase plan.\n\n## Before using this plan\n\nPrioritize the solver's memory needs, SSD capacity and sustained CPU cooling. MATLAB requirements are a starting point; other engineering tools may need different hardware.\n\nThis is a benchmark reference configuration. Only reported components appear in the parts list. Any missing components are listed separately; workload suitability is an editorial assessment, not a new performance measurement.\n\n[Official application requirements](https://www.mathworks.com/support/requirements/matlab-system-requirements.html)",
+    "parts": [],
+    "tags": [
+      "Benchmark reference"
+    ],
+    "isSample": false,
+    "workloadNotes": {
+      "fit": "The appropriate configuration depends on model size, solver, licensing and software version. An RTX 3060 gaming card is not proof of certification for a professional CAD package. Check your department requirements before using this as a purchase plan.",
+      "priorities": "Prioritize the solver's memory needs, SSD capacity and sustained CPU cooling. MATLAB requirements are a starting point; other engineering tools may need different hardware.",
+      "sourceUrl": "https://www.mathworks.com/support/requirements/matlab-system-requirements.html"
+    }
+  },
+  {
+    "id": "creative-editing-reference",
+    "name": "Design and editing · 32 GB reference",
+    "categoryIds": [
+      "creative"
+    ],
+    "budgetTier": "Editing reference",
+    "targetUser": "Creators working on design projects and investigating GPU-assisted video editing.",
+    "benchmarkBuildId": "build-c78cddc2d5c5",
+    "explanation": "This reference combines 32 GB RAM, NVMe storage and an RTX 4080. It offers a configuration to assess against editing software requirements, without treating its gaming FPS as an editing benchmark.\n\n## Why this fits\n\nMemory, source-media codecs, cache space and export formats determine editing suitability. Adobe recommends 32 GB or more for 4K work; that recommendation alone does not guarantee smooth playback for every project. The recorded SSD capacity is unknown.\n\n## Before using this plan\n\nChoose media and cache capacity, a backup plan and a suitable display. Check codec acceleration for your exact application version and camera footage.\n\nThis is a benchmark reference configuration. Only reported components appear in the parts list. Any missing components are listed separately; workload suitability is an editorial assessment, not a new performance measurement.\n\n[Official application requirements](https://helpx.adobe.com/premiere/desktop/get-started/technical-requirements/adobe-premiere-pro-technical-requirements.html)",
+    "parts": [],
+    "tags": [
+      "Benchmark reference"
+    ],
+    "isSample": false,
+    "workloadNotes": {
+      "fit": "Memory, source-media codecs, cache space and export formats determine editing suitability. Adobe recommends 32 GB or more for 4K work; that recommendation alone does not guarantee smooth playback for every project. The recorded SSD capacity is unknown.",
+      "priorities": "Choose media and cache capacity, a backup plan and a suitable display. Check codec acceleration for your exact application version and camera footage.",
+      "sourceUrl": "https://helpx.adobe.com/premiere/desktop/get-started/technical-requirements/adobe-premiere-pro-technical-requirements.html"
+    }
+  },
+  {
+    "id": "everyday-vega-reference",
+    "name": "Everyday desktop reuse · integrated graphics",
+    "categoryIds": [
+      "everyday-student"
+    ],
+    "budgetTier": "Reuse reference",
+    "targetUser": "Owners of an existing Ryzen 5 3400G desktop considering study and office use.",
+    "benchmarkBuildId": "build-5ac98a369937",
+    "explanation": "The source identifies a Ryzen 5 3400G with integrated Radeon Vega 11 graphics. This is a reuse reference for an existing desktop, not a complete shopping list or a reason to buy an old gaming test rig.\n\n## Why this fits\n\nFor documents, browser tabs and lectures, prioritize responsive storage, enough memory and a comfortable display before adding a dedicated GPU. The source omits RAM, storage and the motherboard, so those must be checked on the actual machine.\n\n## Before using this plan\n\nOur planning suggestion is a compatible 16 GB memory kit and an SSD sized for coursework. These are proposed upgrades, not source specifications. Verify motherboard compatibility, operating-system support and the condition of a used machine.\n\nThis is a benchmark reference configuration. Only reported components appear in the parts list. Any missing components are listed separately; workload suitability is an editorial assessment, not a new performance measurement.",
+    "parts": [],
+    "tags": [
+      "Benchmark reference"
+    ],
+    "isSample": false,
+    "workloadNotes": {
+      "fit": "For documents, browser tabs and lectures, prioritize responsive storage, enough memory and a comfortable display before adding a dedicated GPU. The source omits RAM, storage and the motherboard, so those must be checked on the actual machine.",
+      "priorities": "Our planning suggestion is a compatible 16 GB memory kit and an SSD sized for coursework. These are proposed upgrades, not source specifications. Verify motherboard compatibility, operating-system support and the condition of a used machine.",
+      "sourceUrl": null
+    }
+  }
+]

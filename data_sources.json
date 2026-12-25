@@ -1,0 +1,10 @@
+[
+ {"id":"blender_open_data","audience":["creative","engineering"],"type":"dataset","url":"https://opendata.blender.org/download/","license":"CC0","use":"yes","notes":"Daily snapshot. Community-submitted results."},
+ {"id":"so_survey_2026","audience":["it_programming","student"],"type":"dataset","url":"https://github.com/StackExchange/Survey","license":"ODbL 1.0 (database), DbCL 1.0 (contents)","use":"conditional","notes":"Attribute. Adapted databases you share must be ODbL."},
+ {"id":"energystar_computers_v9","audience":["student","engineering"],"type":"dataset","url":"https://data.energystar.gov/d/rxdj-2c88","license":"https://edg.epa.gov/EPA_Data_License.html","use":"conditional","notes":"US EPA public dataset. Read the license page first. Do not use the ENERGY STAR logo or imply endorsement."},
+ {"id":"steam_games_hf","audience":["gaming"],"type":"dataset","url":"https://huggingface.co/datasets/Z02Z/steam-games-dataset","license":"CC BY 4.0 as labelled by uploader","use":"conditional","notes":"120,000+ games, a copy of FronkonGames/steam-games-dataset; prefer the original. Built from Steam and SteamSpy, so the label may not cover all content. Factual fields only."},
+ {"id":"wikibooks_desktop_pc","audience":["all"],"type":"guide","url":"https://en.wikibooks.org/wiki/How_To_Assemble_A_Desktop_PC","license":"CC BY-SA (confirm on page footer)","use":"conditional","notes":"Attribute and share alike. Parts may be outdated."},
+ {"id":"buildcores_opendb","audience":["all"],"type":"dataset","url":"https://github.com/buildcores/buildcores-open-db","license":"New data CC BY-NC-SA 4.0","use":"no","notes":"Commercial use needs written permission."},
+ {"id":"ifixit_photos","audience":["all"],"type":"guide","url":"https://makezine.com/projects/build-a-pc-from-scratch/","license":"CC BY-NC-SA 3.0 (iFixit images)","use":"no","notes":"Non-commercial only."},
+ {"id":"haffner_parts_to_pc","audience":["all"],"type":"guide","url":"https://iu.pressbooks.pub/frompartstopc/?p=4","license":"All rights reserved","use":"no","notes":"Free to read, not free to reuse."}
+]

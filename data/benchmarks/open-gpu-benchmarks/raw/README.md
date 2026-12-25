@@ -1,0 +1,1 @@
+The immutable Open GPU Benchmarks snapshots are retained at `data/raw/open-gpu-benchmarks/official.json`, `dashboard.json`, `gpus.json` and `testbenches.json`. They are not rewritten. The source license and attribution are recorded in `data/benchmarks/SOURCES.md` and `license_register.csv`.

@@ -1,0 +1,40 @@
+[
+  {
+    "source": "gpu_benchmarks.csv",
+    "public": false,
+    "reason": "Origin and redistribution license undocumented. Keep the private CSV and archived rig mapping out of all reader pages and client data."
+  },
+  {
+    "source": "data/raw/blender_open_data/opendata-latest.zip",
+    "public": true,
+    "license": "CC0-1.0",
+    "licenseFile": "LICENSE.txt",
+    "method": "https://opendata.blender.org/about/",
+    "script": "scripts/prepare-blender.py",
+    "output": "data/processed/blender-scores.json"
+  },
+  {
+    "source": "Open GPU Benchmarks official.json",
+    "public": true,
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://opengpubenchmarks.com/api/v1/official.json",
+    "tablesUrl": "https://opengpubenchmarks.com/benchmarks/",
+    "snapshot": "2026-11-22T19:52:37.110117+00:00",
+    "release": "1.20.0.0",
+    "output": "data/processed/gaming-benchmarks.json",
+    "method": "Official maintainer-verified game runs are reduced to public rows with FPS, resolution, GPU, graphics preset, upscaling, operating system and test-bench conditions. The page carries attribution and links to the source license."
+  },
+  {
+    "source": "PCGameBenchmarks public dataset",
+    "public": true,
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://github.com/emilioagustin83/pc-game-fps-dataset",
+    "tablesUrl": "https://pcgamebenchmarks.com/methodology",
+    "snapshot": "2026-12-01",
+    "release": "2026-12-01",
+    "output": "data/processed/gaming-benchmarks.json",
+    "method": "Reference-GPU model estimates at 1080p High for Fortnite, Grand Theft Auto V, Valorant, Apex Legends and Call of Duty: Warzone. Each row is labeled as an estimate and preserves the source limitations."
+  }
+]
