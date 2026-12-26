@@ -236,6 +236,10 @@ function build() {
     }
     writeJson(temporary, 'catalog-index.json', products)
     writeJson(temporary, 'productSpecs.json', productSpecs)
+    writeJson(path.join(root, 'public', 'data'), 'ai-catalog.json', {
+      generatedAt: new Date().toISOString(),
+      products: products.filter(product => !product.benchmarkBuildId && productSpecs[product.id]?.publication === 'public').map(({id, type, name, shortSpec, isSample}) => ({id, type, name, shortSpec, isSample, specs: productSpecs[id]?.specs || {}, use: productSpecs[id]?.use || '', check: productSpecs[id]?.check || '', publication: productSpecs[id]?.publication || ''}))
+    })
     const gaming = sourceRows()
     const benchmarkRuns = JSON.parse(fs.readFileSync(path.join(processedSource, 'gaming-benchmarks.json'), 'utf8'))
     const display = buildDisplay(benchmarkRuns.records)

@@ -1157,6 +1157,16 @@ h1,h2,h3 { color:var(--ink); letter-spacing:-.036em; text-wrap:pretty; }
 .product-info dl>div { align-items:start; }
 .part-reason { color:var(--body); font-size:.84rem; }
 .custom-build-feature { margin:20px 0 28px; padding:26px; border:1px solid var(--edge); border-radius:16px; background:linear-gradient(135deg,#102a32,#1d4a50); color:#e7f2ef; }
+.ai-advisor { margin:28px 0; padding:22px; border:1px solid var(--line); border-radius:14px; background:var(--raised); }
+.ai-advisor h2 { margin:5px 0 7px; }
+.ai-advisor>p { max-width:70ch; }
+.ai-advisor form { display:grid; gap:10px; max-width:760px; margin-top:16px; }
+.ai-advisor textarea { width:100%; resize:vertical; min-height:84px; }
+.ai-advisor button { justify-self:start; }
+.ai-advisor-answer { max-width:760px; margin-top:18px; padding:15px 17px; border-left:3px solid var(--accent); background:var(--panel); }
+.ai-advisor-answer p { white-space:pre-wrap; margin:7px 0 0; }
+.ai-advisor-error { color:#9b3d2d; font-weight:600; }
+.ai-advisor small { display:block; max-width:760px; margin-top:14px; color:var(--muted); }
 .custom-build-feature h2 { margin:6px 0 8px; color:#fff; }
 .custom-build-feature p { max-width:70ch; color:#c9dcda; }
 .custom-build-feature .feature-label { color:#a8e0cb; }

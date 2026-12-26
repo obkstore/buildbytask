@@ -5,6 +5,7 @@ import { PlanFinder } from '../../components/CategoryBuilds'
 import BuildSearch from '../../components/BuildSearch'
 import {PartIcon} from '../../components/Icons'
 import UpgradePath from '../../components/UpgradePath'
+import AiBuildAdvisor from '../../components/AiBuildAdvisor'
 
 export const metadata=pageMeta('PC builds by task','Find a starting configuration, compare parts or plan an upgrade with the component catalog.','/builds/')
 export default function Builds(){
@@ -16,6 +17,7 @@ export default function Builds(){
     <section className="custom-build-feature" aria-labelledby="custom-build-feature-title"><span className="feature-label">Custom builds pilot</span><h2 id="custom-build-feature-title">Start with a gaming build that explains every part</h2><p>Four gaming tiers now show the parts, compatibility result, manufacturer evidence and upgrade path together. Use them as a checked starting point, then customize the configuration.</p><a className="primary" href="/category/gaming/">Explore the four Gaming builds →</a></section>
     <PlanFinder catalog={catalog}/>
     <div className="category-grid">{catalog.categories.map(c=><a className="category-card" href={'/category/'+c.slug+'/'} key={c.id}><h2>{c.name}</h2><p>{c.description}</p><span>Explore builds →</span></a>)}</div>
+    <AiBuildAdvisor/>
     <section id="upgrade" className="catalog-section"><h2>Upgrade your current PC</h2>
       <p>Start with the task that slows you down. Record your current parts, check fit and compare one change at a time.</p>
       <nav className="jump-links"><a href="#customize">Enter my parts</a><a href="/guides/memory-capacity/">Check RAM</a><a href="/benchmarks/gpus/">Compare Blender scores</a><a href="/guides/student-storage/">Plan storage</a></nav>
