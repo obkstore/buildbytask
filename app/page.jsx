@@ -31,6 +31,11 @@ export default function Home(){
       <a href="/hardware/" className="catalog-entry-card"><Icon name="chip" size={30}/><span><strong>PC Builds &amp; Hardware</strong><small>Compare components and assemble a custom desktop.</small></span><b aria-hidden="true">→</b></a>
       <a href="/laptops/" className="catalog-entry-card"><Icon name="grid" size={30}/><span><strong>Laptops</strong><small>Find business, student, creative and gaming laptops.</small></span><b aria-hidden="true">→</b></a>
     </section>
+    <section className="home-ai-promo" aria-labelledby="home-ai-title">
+      <span className="home-ai-orb" aria-hidden="true">✦</span>
+      <div><span className="home-ai-kicker">Cloudflare Workers AI</span><h2 id="home-ai-title">Get a clearer answer before you build</h2><p>Ask about parts, compatibility or an upgrade. Our AI advisor uses the published catalog and tells you when a detail still needs checking.</p></div>
+      <a className="home-ai-link" href="/builds/#ai-advisor">Ask the AI advisor <span aria-hidden="true">→</span></a>
+    </section>
     <section className="task-picker" id="categories">
       <div className="section-heading"><h2>Choose your task</h2><a className="library-link" href="/builds/"><Icon name="grid"/> Match multiple tasks</a></div>
       <div className="task-rail">{catalog.categories.map(c=><a key={c.id} href={'/category/'+c.slug+'/'}>

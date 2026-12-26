@@ -24,17 +24,22 @@ export default function AiBuildAdvisor() {
     finally { setLoading(false) }
   }
 
-  return <section className="ai-advisor" aria-labelledby="ai-advisor-title">
-    <span className="feature-label">Cloudflare AI advisor</span>
-    <h2 id="ai-advisor-title">Ask about a build choice</h2>
-    <p>Ask for a plain-language comparison or a compatibility detail. Answers use the published catalog and identify facts that still need manufacturer confirmation.</p>
+  return <section id="ai-advisor" className="ai-advisor" aria-labelledby="ai-advisor-title">
+    <div className="ai-advisor-head">
+      <div className="ai-advisor-brand"><span className="ai-advisor-orb" aria-hidden="true">✦</span><span><strong>Cloudflare Workers AI</strong><small>Build by Task advisor</small></span></div>
+      <span className="ai-advisor-badge">Catalog grounded</span>
+    </div>
+    <div className="ai-advisor-copy">
+      <div><h2 id="ai-advisor-title">Ask the AI advisor before you buy</h2><p>Get a clear second opinion on a part choice, upgrade or compatibility question. The advisor uses the published catalog and calls out facts that still need manufacturer confirmation.</p></div>
+      <ul className="ai-advisor-points" aria-label="Advisor features"><li>Plain-language explanations</li><li>Published catalog context</li><li>Unknowns called out clearly</li></ul>
+    </div>
     <form onSubmit={ask}>
       <label htmlFor="ai-advisor-question">Your question</label>
-      <textarea id="ai-advisor-question" value={question} onChange={event=>setQuestion(event.target.value)} maxLength={800} rows={3} placeholder="Will this CPU and GPU suit a 1440p gaming build?" />
-      <button className="primary" type="submit" disabled={loading}>{loading ? 'Thinking…' : 'Ask the advisor'}</button>
+      <div className="ai-advisor-input"><textarea id="ai-advisor-question" value={question} onChange={event=>setQuestion(event.target.value)} maxLength={800} rows={3} placeholder="Will this CPU and GPU suit a 1440p gaming build?" /><div><span>Use exact model names for a more useful answer.</span><span>{question.length}/800</span></div></div>
+      <button className="ai-advisor-submit" type="submit" disabled={loading}><span>{loading ? 'Thinking…' : 'Ask the advisor'}</span><span aria-hidden="true">→</span></button>
     </form>
     {error&&<p className="ai-advisor-error" role="alert">{error}</p>}
-    {answer&&<div className="ai-advisor-answer" role="status"><strong>Advisor answer</strong><p>{answer}</p></div>}
-    <small>AI can make mistakes. Confirm exact model numbers, support lists and power requirements before buying.</small>
+    {answer&&<div className="ai-advisor-answer" role="status"><div><strong>Advisor answer</strong><span>AI-generated from the published catalog</span></div><p>{answer}</p></div>}
+    <small className="ai-advisor-disclaimer">AI can make mistakes. Confirm exact model numbers, support lists and power requirements before buying.</small>
   </section>
 }

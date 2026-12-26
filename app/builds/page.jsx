@@ -14,7 +14,7 @@ export default function Builds(){
   return <section className="catalog-page frame">
     <nav className="build-jumps" aria-label="Build tools"><a href="#customize">Customize your build</a><a href="#upgrade">Upgrade your PC</a><a href="/products/">Browse products</a></nav>
     <h1>What will you use your PC for?</h1>
-    <section className="custom-build-feature" aria-labelledby="custom-build-feature-title"><span className="feature-label">Custom builds pilot</span><h2 id="custom-build-feature-title">Start with a gaming build that explains every part</h2><p>Four gaming tiers now show the parts, compatibility result, manufacturer evidence and upgrade path together. Use them as a checked starting point, then customize the configuration.</p><a className="primary" href="/category/gaming/">Explore the four Gaming builds →</a></section>
+    <section className="custom-build-feature" aria-labelledby="custom-build-feature-title"><span className="feature-label">Custom builds pilot</span><h2 id="custom-build-feature-title">Start with a gaming build that explains every part</h2><p>Four gaming tiers now show the parts, compatibility result, manufacturer evidence and upgrade path together. Use them as a checked starting point, then customize the configuration.</p><div className="custom-build-actions"><a className="primary" href="/category/gaming/">Explore the four Gaming builds →</a><a className="custom-build-ai-link" href="#ai-advisor">Ask the AI advisor</a></div></section>
     <PlanFinder catalog={catalog}/>
     <div className="category-grid">{catalog.categories.map(c=><a className="category-card" href={'/category/'+c.slug+'/'} key={c.id}><h2>{c.name}</h2><p>{c.description}</p><span>Explore builds →</span></a>)}</div>
     <AiBuildAdvisor/>
