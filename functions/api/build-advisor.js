@@ -46,20 +46,32 @@ export async function onRequestPost({request, env}) {
   } catch { return json({error: 'The product catalog is temporarily unavailable.'}, 503) }
 
   const context = relevantProducts(catalog.products || [], question)
-  const prompt = [
+  const systemPrompt = [
     'You are the Build by Task PC build advisor.',
-    'Answer using only the catalog context below and the user question.',
     'Never invent prices, FPS, compatibility, availability, benchmarks, or specifications.',
     'If the context does not contain a fact, say that it is unknown and tell the user what exact manufacturer detail to check.',
-    'Use concise plain English. Mention when a result is a planning suggestion rather than verified compatibility.',
+    'Use concise plain English. Mention when a result is a planning suggestion rather than verified compatibility.'
+  ].join('\n\n')
+  const userPrompt = [
     `User question: ${question}`,
     `Catalog context: ${JSON.stringify(context)}`
   ].join('\n\n')
 
   try {
-    const result = await env.AI.run(MODEL, {prompt, max_tokens: 450, temperature: 0.2})
-    const answer = typeof result?.response === 'string' ? result.response.trim() : ''
+    const result = await env.AI.run(MODEL, {
+      messages: [
+        {role: 'system', content: systemPrompt},
+        {role: 'user', content: userPrompt}
+      ],
+      max_tokens: 450,
+      temperature: 0.2
+    })
+    const answer = [result?.response, result?.choices?.[0]?.message?.content, result?.choices?.[0]?.text]
+      .find(value => typeof value === 'string' && value.trim())?.trim() || ''
     if (!answer) return json({error: 'The AI service returned no answer.'}, 502)
     return json({answer, model: MODEL, contextCount: context.length})
-  } catch { return json({error: 'The AI service could not answer right now.'}, 502) }
+  } catch (error) {
+    console.error('build-advisor inference failed', error instanceof Error ? error.message : 'unknown error')
+    return json({error: 'The AI service could not answer right now.'}, 502)
+  }
 }
